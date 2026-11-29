@@ -1,7 +1,14 @@
 {
- "updated": "2026-11-29T12:23:58.714Z",
+ "updated": "2026-11-29T18:21:06.810Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
+  {
+   "cat": "media",
+   "source": "East Kootenay News Online Weekly",
+   "title": "Report focuses on water pollution in key U.S./Canada watershed",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjFzTzhrOU1MU2FPc3I0SVVmSWN4VzFnOUpmRWJNdGlmcTlZRWlFREtLaXlBRlpKdkpaNlVVTmRwVXlXMmVjSHVDbHpkRGxfc1YzNU96YW0tOVdNTHNTN29HYmZlYUprcUpSQkVHaDRlRkd2RFNRajAwMW1yQU9QTHNXdFZqaVhFSjRIUjM5cGM1TzNRbDl6SGl4YjU4V0pHU04zX1JjQUlpZw?oc=5",
+   "date": "2026-11-28"
+  },
   {
    "cat": "media",
    "source": "The Weather Network",
@@ -12,7 +19,7 @@
   {
    "cat": "media",
    "source": "News",
-   "title": "Current drought conditions - Agriculture and Agri-Food Canada",
+   "title": "Current drought conditions - Agriculture and Agri-food Canada",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc2RtZHR3NEhNVFBZOXYwQ0hIV19vTTh3NDQ0YVlRem1wcDktaWx2bFAwR1FFek94Q0puSUE4UzdHVy13dmpPTjVUVC0yZEM4Zi1RZHRUSFNOTm9nN0k5enlPaUFscGt1QVpnNktGY1dOcVpvSVlFUjlaVnZJZy1UWFdfQXVTa1hIclZ2MTRRalRUdHo4a2hxdGxpRmtDLXlKa0o3UUZVeHFFOVNwV1FLUW5uS09oa0E?oc=5",
    "date": "2026-11-10"
   },
@@ -134,13 +141,6 @@
    "title": "By the Numbers: Building the Workforce Our Watersheds Need",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12MWFnclBWdkRNaFVYeUpabDRobFRNTkZwcGtYc1FDVjJzNERYbzBPVE9HeERaYnBvSldLNElrZFpnNEdXRGo2b1F0UDdhbzB3bTdxdkZ4QVUtRV9wcGREUWczeFlVc0ZYNXhNdDZzeTM?oc=5",
    "date": "2026-07-02"
-  },
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "Surrey slammed for flouting Metro Vancouver water restrictions",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlN6cVZ4dXJ0NGcxb0NuaVo0Uk9YWU5DSTdIY2RUOHVCaFN1STREVjZtNmVMN1lEQlNVbTFFVjg5OXR2OE5tdUw1RjFpck1VZWt4RzFEd1hMUVFnUXlaMEphZm1USGFLNjh3S3V3MkdIb1JjNTM3dWUxYnl5RjQ5NUxCd0RKdnZybm1LaFBhYTE4Qm9XSDlHWTlES2QzTlA2YnAtLUpZTUhaeUk?oc=5",
-   "date": "2026-06-19"
   },
   {
    "cat": "coalition",
