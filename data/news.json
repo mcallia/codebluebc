@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:52:59.237Z",
+ "updated": "2026-12-03T06:40:13.510Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
@@ -116,13 +116,6 @@
   },
   {
    "cat": "media",
-   "source": "Government of British Columbia",
-   "title": "B.C. Flood Strategy - Province of British Columbia",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdjN5S3QwYm9sTDVISEE4Ti05UmxyQ0t3U1VfMzZpRHNrdFNXYkZTdEdCYlBFQjNBc3EtbWgyTmdjcUJKdExldlJHeFNnbElUdko0ZnF1Tm1pUXRrdXowbGJ6Q1dISFBTY1Rlb0hrMVdsM2Y1VDM3V0VhUWVRZHZ4U0RRVzZUd3dEcEZRa1NiNW1QTHlpRGRScEJrUHNxSlcxcmRmWVNEOVhKNVdjUnE2Q0steXRNR2drYTB2RzVSb1FiNTZOMzZoRFljWW13b3BpZkhpZ09yV3BwclJ1NnlwY2ZB?oc=5",
-   "date": "2026-07-13"
-  },
-  {
-   "cat": "media",
    "source": "BC Gov News",
    "title": "Work underway on three conservation planning projects",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBON1luUVFHOG04d2tnUVBTZDZRenFkX0szRHpFbF90aWhqN2FnN2xfUXBrdlJqVmVnMHhFRHlBeTYzbTRKRV9SNFpWTU4zQWduUVRNekJVWkVTNUp3OExxOQ?oc=5",
@@ -150,6 +143,13 @@
    "date": "2026-04-09"
   },
   {
+   "cat": "media",
+   "source": "The Weather Network",
+   "title": "Low snowpack in Interior B.C. sparks concerns for agriculture and wildfire risks",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbTBZOV9IUWNUUUZWYWxrbm9rRkdQOXhOdk94NEtSMTF4LTdsRjZ3blc0Nks5TmhHUUdmU0ZtbFltQXdkRkVrQmpTLVhaWmtiOFdZMXVuODNRcG5sZUxNNG1ydGptVnZyd2VMU1VYcmVzM2k5UE1qX0tEWlgtU1BwN1JsbzI2cm9VWEd0SnJvLUdHOGx0Mm1rck5uRFNIUGt2aHZhcjRlOFpDb0owd25fY1pFaGdEVE1vaHl0ZHZyWThCdlcwUE1wcjEybDNEcFlIZE9sWWE0XzBUUQ?oc=5",
+   "date": "2026-02-25"
+  },
+  {
    "cat": "codeblue",
    "source": "CodeBlue BC",
    "date": "2026-02-19",
@@ -157,18 +157,18 @@
    "url": "https://www.codebluebc.ca/western-painted-turtle"
   },
   {
+   "cat": "media",
+   "source": "Government of British Columbia",
+   "title": "Be prepared for extreme heat and drought - Province of British Columbia",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1CRlRLVGU1M2taX3gzSFdYb3AyU2NtWXBITExzbEgtUUNnVFJfYWwwQ0dfWmhXUDhqR2g2elRYUXZ2VEk?oc=5",
+   "date": "2026-02-06"
+  },
+  {
    "cat": "codeblue",
    "source": "CodeBlue BC",
    "date": "2025-11-10",
    "title": "Time to Get Serious About the Price of Water in BC",
    "url": "https://www.codebluebc.ca/time-to-get-serious-about-the-price-of-water-in-bc"
-  },
-  {
-   "cat": "media",
-   "source": "Canada WaterPortal",
-   "title": "British Columbia",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CcmdJWWV5a1hCalh2dVA0blVxOGxxQVE0ellNY25oMy1OajEyUmF6WkdRbTRoYzA3c2lEeXBCbWxTdVV4UUFJMzJ6ck5NZw?oc=5",
-   "date": "2025-11-10"
   },
   {
    "cat": "codeblue",
