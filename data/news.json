@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:22:53.551Z",
+ "updated": "2026-12-05T00:38:34.055Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
@@ -11,16 +11,16 @@
   },
   {
    "cat": "media",
-   "source": "News",
-   "title": "Current drought conditions - Agriculture and Agri-food Canada",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc2RtZHR3NEhNVFBZOXYwQ0hIV19vTTh3NDQ0YVlRem1wcDktaWx2bFAwR1FFek94Q0puSUE4UzdHVy13dmpPTjVUVC0yZEM4Zi1RZHRUSFNOTm9nN0k5enlPaUFscGt1QVpnNktGY1dOcVpvSVlFUjlaVnZJZy1UWFdfQXVTa1hIclZ2MTRRalRUdHo4a2hxdGxpRmtDLXlKa0o3UUZVeHFFOVNwV1FLUW5uS09oa0E?oc=5",
-   "date": "2026-11-10"
+   "source": "The Weather Network",
+   "title": "Canada, is El Niño coming for your ski season?",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGZnQ2VMaXZNMmFOcXFmZDRWVnAwX2Y4RWF6bnFMZ1F6c1JjYTEyUHhOQ01na05VOXRBWkZ5WnpXUkpNSjJ0MjN0MWU2TEl4ZlNDcmhwTmhlLUpYMy12dDdQbmV3X1A3bmFFMFNXajVubm54VWlxTmprN2RlY09xYTJKZ0MwQ0xtSkloNnNEVzBQc1BZNWdLdV82VS1pRHVwVUhfMHZB?oc=5",
+   "date": "2026-11-27"
   },
   {
    "cat": "media",
    "source": "News",
-   "title": "Canadian Drought Outlook - Agriculture and Agri-Food Canada",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUGx5WC03LU82eEVjRml0SHF0M1B3eVppRlh6RnNXdEEzaUxRMjNFWnpwUzhIbG1aQ2FnVlpFUXRQdFVLdXpMUGdTWW15UUQyQTN0RzRURlQwTVc2UTloQktqem12RzhlU1ZURjVtNkdBNXpaVmVBejAtYmdjNF9ldW5WcnZSUkhRNC04eHp4M05OMDg?oc=5",
+   "title": "Current drought conditions - Agriculture and Agri-food Canada",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc2RtZHR3NEhNVFBZOXYwQ0hIV19vTTh3NDQ0YVlRem1wcDktaWx2bFAwR1FFek94Q0puSUE4UzdHVy13dmpPTjVUVC0yZEM4Zi1RZHRUSFNOTm9nN0k5enlPaUFscGt1QVpnNktGY1dOcVpvSVlFUjlaVnZJZy1UWFdfQXVTa1hIclZ2MTRRalRUdHo4a2hxdGxpRmtDLXlKa0o3UUZVeHFFOVNwV1FLUW5uS09oa0E?oc=5",
    "date": "2026-11-10"
   },
   {
@@ -29,6 +29,13 @@
    "title": "NEWS RELEASE: You can&#8217;t build an economic powerhouse without water security- Coalition Responds to Federal Budget 2026",
    "url": "https://watershedsecurity.ca/news-release-federal-budget-2026/",
    "date": "2026-11-05"
+  },
+  {
+   "cat": "media",
+   "source": "Victoria News",
+   "title": "B.C. records unprecedented drought codes during 2026 wildfire season",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcUNNTVJUcUw2dVRIRW5SNzZ0NVhzWlN2VDVLZ3NUVGk3Y041ZVZXYUJyXzZVck9GbExwRllYT2JKT2V0ZWJuakgtZWZEM2Q1dF8yR3JFV3VOYXRhOV8xRnlSZUs0ZjB3bjV0THM5VEUzQkNjc1JwdURnakRGVXgzdlYtZlVXOUgwcjd2bXAtTEZGUDVFOVJiSkVVTThnM2JZVEs1SVRB?oc=5",
+   "date": "2026-10-30"
   },
   {
    "cat": "coalition",
@@ -53,16 +60,23 @@
   },
   {
    "cat": "media",
-   "source": "Government of British Columbia",
-   "title": "Monitoring aquifers: Provincial Groundwater Observation Well Network - Province of British Columbia",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaTRMN2FLallkM0hQbVhwLThsSENWR183YkJJX1NaN3VqeVNpamh0UnZTRmVwb19iNF9BaVk3UXhlQlZsc0cydjVlTlVqeXBwWEh2U2tETDlHeVN1YVpuYi1fMmVyRk1VMEVILVlvaWdYX1pCc3lLVEVVcHpWdi1SZTZickJxMzg3a1dZbFdka2M1TUNBTk1GOWFkaXFXTmJRcnZHSnB4bGdXZkVKSjhiSDlWS25DS1VDVzcyXzlMU2otb1BBd25vZFZFMA?oc=5",
-   "date": "2026-09-22"
+   "source": "CBC",
+   "title": "First Nations in B.C. Interior feel 'fear and scarcity' amidst drought-stricken salmon run",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1dObG5GUVVzcFZSNExMcm9RbFhzdWF2LXZPdzVzRmJQTWFXd3BiNjhrczhkWXhPVFBPUTc4M3RqNk10M3RZLXVRZE03VlVIQ3ZkYlptQW5KSDdZbm9tM3FzSXRxY1ltT0xnU3BpX1MtRGk0WVQ5Nk05N1VIMjdTdTI1VEtTdjhyWGZNWVFnQldiQ3RtMGFOSg?oc=5",
+   "date": "2026-09-23"
   },
   {
    "cat": "media",
-   "source": "PreventionWeb.net",
+   "source": "Wrangell Sentinel",
+   "title": "Canada, B.C., First Nation all line up in support of mines in transboundary watershed",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEs1M1VyM0EyNjVCNXk2cm9BNEdLeDJ2ZEV6V0hVYV92OUpGRzIxbUI2NW85blJqaV9idVlFSGtNOU55emFBWkpaRGFkbUVFWkZtYjlhbmdMck5JcVc4d29wTG9zVmxQeXdDazh5aWZEeV9NQ0ctdmtINmRvQ1RFZFkzc096YVU5LVV6dlVhNGxtRlBfd3d5aUs5aDZrNGttclgtUWwtdEg5dk50SUJJdlF1cHhXdTY1SDJRYXBUNDI1UQ?oc=5",
+   "date": "2026-09-23"
+  },
+  {
+   "cat": "media",
+   "source": "The Conversation",
    "title": "How to tackle persistent drought: Lessons from British Columbia",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVFHZkJYbk1pMjFTb0x1a212Z0ZyQ1ptbmF3UGpRSi1vbEgzQUFRZkMwVWtnSjhTWDgzQWNTcHpVXzZja1Y2OS1TTXFPNUVaNUdfZDdnRGdReGQ0T0FyMGE1WWRha3o2SVVGczF4ZS1tMzBoTkdGX21ERS1hMWh2Um5OczBhVmZ0bmpVLWRoSTBWcm8?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmFOS3pITEw1ZV91Z1BBck9NNEtYTTBwa1hIWnpKSTBNVVVIZFpjWkNzYVQzOGFJY1dRaFhKcVlVU0lqUmhMRkczYTNseklMVTNLam16TTV2RDhZeVVwXzk0V3ZGTE1GNFNvemN2enpLZVFJb0JuQzZhdXN1ZWQzbXBDMndjczRHMXNLakZLUEJwOEx6dFJfQlBTNm43dw?oc=5",
    "date": "2026-09-20"
   },
   {
@@ -88,6 +102,13 @@
   },
   {
    "cat": "media",
+   "source": "CBC",
+   "title": "B.C. temporarily rescinds protection order for the Salmon River watershed",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXFkdnVDSkljOWJ0VW84M2o1cEY5dTVDRV9faktQNzhhSldqUXVuY3U5MXl2OGRSaFhaQzlFbXFyNkZJX1czMmpzQkkwR3c3Q2Iwcl9xc3lBZFR3ZkViUTFsemZISU5PcDVDRzB1SXRxVEdmOGIzdXduZzVORU1PQVlsb0otSTdzajVhbDlMTkdFWVlpWUFzNEZXeV9yYWE2N2ZaZXFXdzNDeEk?oc=5",
+   "date": "2026-08-11"
+  },
+  {
+   "cat": "media",
    "source": "Canada WaterPortal",
    "title": "Effects of Drought on Salmon in British Columbia Rivers",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4U3k1eHZ4TWxxU3NuWFh5Ym52UVZUSTM1TjNaT1I0NzJfN3NBU3FzMjNUeF9XNVM4b3BCbVVVR2U5bHBuVzA2VUhn?oc=5",
@@ -95,10 +116,10 @@
   },
   {
    "cat": "media",
-   "source": "CBC",
-   "title": "B.C. restricts water usage on Salmon River watershed amid 'severe' drought",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzZ3QUxaU0lZOVRTTmR1d2Vua1ZXdzBaNnQ4OEEzbzI2alpKdEFFNEYwVERhV3ZvSUpWaTlxZjJRWWxhYnB0aE0yN3V2ejJyODZQVGRIdHZaZ19MUmZhVEJqdk15OUtadkZ5VEVKYjFxS3BLUWhsdnd2R0paQktXSmlCRkpmRDRUOTlzQ3JWdk82WlBnSWxENDhB?oc=5",
-   "date": "2026-07-28"
+   "source": "My East Kootenay Now",
+   "title": "Experts say severe drought is the new normal, and B.C.'s water strategy is stuck in crisis mode",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOGFzRDVDa0FOd29NT0JMVlQ2SlppWU1WQ0NxZlVzR3JJX3ZPTDYyR0RKSnJQSHZZbFZQNXJld29VNkdvOVVXd1F3YTVTZXJ0c29rMkVCd2RzY3BjVm9USm1zRXlPVzlQQUQ1OWIzZXVqWUYyWkh2WFl5YUdSVjd4LVo1TUtSNTJQa0h4c0l6VmdIWS1qblRzVDN4WGplc01uRkxqTm16TERPYUFyTHJHdGxFSnhsbG8ybWd3UnNWTzhDWVhvcHhrZ0h6TWg5T0tzOFNIUFJQRk5SbC1SM0ZRNVpjLU85dw?oc=5",
+   "date": "2026-08-01"
   },
   {
    "cat": "codeblue",
@@ -106,6 +127,13 @@
    "date": "2026-07-23",
    "title": "Why Building More Reservoirs Won't Solve BC's Water Problem",
    "url": "https://www.codebluebc.ca/why-building-more-reservoirs-wont-solve-bcs-water-problem"
+  },
+  {
+   "cat": "media",
+   "source": "UVic News",
+   "title": "Experts on drought in BC",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04QWhMSG55d2t3WkppWE11djIwcjRoc2U3c2o0dTR5dm5nX3F1MUFZYXplYVNiZDhiOTdraEJZN19lMFFDR1lIMmR4WDJEMVZDbUNNS3otRXFTVXh1ZmJNNXQ1Qjk1c0U1ZkU2dE1zYw?oc=5",
+   "date": "2026-07-15"
   },
   {
    "cat": "media",
@@ -122,13 +150,6 @@
    "date": "2026-06-17"
   },
   {
-   "cat": "media",
-   "source": "CBC",
-   "title": "Vancouver Island's low snowpack likely to affect salmon populations: researchers",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd1o1QzhUN1UwWFRTMlZfTnB6TXBZSkJDVVRpYXIxRG5VeElWcHhJeUthcDJiLTNpU29vcTNQd1dBZ241OUVDRUp6aUltNUtqREZqMVpzTW9zY1NfTHVUNzh1RTZSUmhnZVp3eU43NGkzSm5zZms4MWtLN2l3N2ZJZm1TbWM5X0NNMVQ2dXRvc28?oc=5",
-   "date": "2026-04-22"
-  },
-  {
    "cat": "codeblue",
    "source": "CodeBlue BC",
    "date": "2026-04-21",
@@ -136,32 +157,11 @@
    "url": "https://www.codebluebc.ca/western-toad"
   },
   {
-   "cat": "media",
-   "source": "CBC",
-   "title": "Average B.C. snowpack of 92% masks 'strong regional divide,' says provincial bulletin",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWZrRWdiQ18yX3lyemo5MmFWRjhManptSmFPcWtmZzRVOHA4RjVEUm95Mk1STElzakJ2OXlZTE9VamR1amExdlR4TGtNanZWbDlTQmktcVJVdGlRM2ZnQWFnZTVsT244ZnFMMDc0cWRjaUNIeDktTmMtTmNUdjNfQU95Sm5UMmEya0VCWFBncEtsdw?oc=5",
-   "date": "2026-04-09"
-  },
-  {
-   "cat": "media",
-   "source": "The Weather Network",
-   "title": "Low snowpack in Interior B.C. sparks concerns for agriculture and wildfire risks",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbTBZOV9IUWNUUUZWYWxrbm9rRkdQOXhOdk94NEtSMTF4LTdsRjZ3blc0Nks5TmhHUUdmU0ZtbFltQXdkRkVrQmpTLVhaWmtiOFdZMXVuODNRcG5sZUxNNG1ydGptVnZyd2VMU1VYcmVzM2k5UE1qX0tEWlgtU1BwN1JsbzI2cm9VWEd0SnJvLUdHOGx0Mm1rck5uRFNIUGt2aHZhcjRlOFpDb0owd25fY1pFaGdEVE1vaHl0ZHZyWThCdlcwUE1wcjEybDNEcFlIZE9sWWE0XzBUUQ?oc=5",
-   "date": "2026-02-25"
-  },
-  {
    "cat": "codeblue",
    "source": "CodeBlue BC",
    "date": "2026-02-19",
    "title": "The Western Painted Turtle is BC's Coolest Local: Five Facts",
    "url": "https://www.codebluebc.ca/western-painted-turtle"
-  },
-  {
-   "cat": "media",
-   "source": "Government of British Columbia",
-   "title": "Be prepared for extreme heat and drought - Province of British Columbia",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1CRlRLVGU1M2taX3gzSFdYb3AyU2NtWXBITExzbEgtUUNnVFJfYWwwQ0dfWmhXUDhqR2g2elRYUXZ2VEk?oc=5",
-   "date": "2026-02-06"
   },
   {
    "cat": "codeblue",
