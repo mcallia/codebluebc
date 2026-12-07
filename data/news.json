@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:41:14.966Z",
+ "updated": "2026-12-07T06:38:12.123Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
@@ -73,6 +73,13 @@
    "date": "2026-09-15"
   },
   {
+   "cat": "media",
+   "source": "CBC",
+   "title": "B.C. drought forces volunteers to rescue salmon from drying streams",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTczZ3h3bzNGdG0yV18wQjJtMXpzWFo2d0Mwa0swcWhFcnBmNWZJcU5sZ19JbllQVXBfTkVhTnM4dk9ocHlPMDNuaS0yc21DV3BQWkNKNEJkaVVjcTB5NFFzdXdGam9MS2N4SlNFc0FwdGRPZHVKZlI2ZXBCR3BNdU9RbG5UVWM?oc=5",
+   "date": "2026-09-06"
+  },
+  {
    "cat": "coalition",
    "source": "BC Watershed Security Coalition",
    "title": "Statement: BC-Canada Cooperative Prosperity Agreement",
@@ -134,13 +141,6 @@
    "title": "By the Numbers: Building the Workforce Our Watersheds Need",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12MWFnclBWdkRNaFVYeUpabDRobFRNTkZwcGtYc1FDVjJzNERYbzBPVE9HeERaYnBvSldLNElrZFpnNEdXRGo2b1F0UDdhbzB3bTdxdkZ4QVUtRV9wcGREUWczeFlVc0ZYNXhNdDZzeTM?oc=5",
    "date": "2026-07-02"
-  },
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "Surrey slammed for flouting Metro Vancouver water restrictions",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlN6cVZ4dXJ0NGcxb0NuaVo0Uk9YWU5DSTdIY2RUOHVCaFN1STREVjZtNmVMN1lEQlNVbTFFVjg5OXR2OE5tdUw1RjFpck1VZWt4RzFEd1hMUVFnUXlaMEphZm1USGFLNjh3S3V3MkdIb1JjNTM3dWUxYnl5RjQ5NUxCd0RKdnZybm1LaFBhYTE4Qm9XSDlHWTlES2QzTlA2YnAtLUpZTUhaeUk?oc=5",
-   "date": "2026-06-19"
   },
   {
    "cat": "coalition",
