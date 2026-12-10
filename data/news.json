@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:30:48.983Z",
+ "updated": "2026-12-10T18:26:13.556Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
@@ -10,25 +10,11 @@
    "date": "2026-11-27"
   },
   {
-   "cat": "media",
-   "source": "News",
-   "title": "Current drought conditions - Agriculture and Agri-food Canada",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc2RtZHR3NEhNVFBZOXYwQ0hIV19vTTh3NDQ0YVlRem1wcDktaWx2bFAwR1FFek94Q0puSUE4UzdHVy13dmpPTjVUVC0yZEM4Zi1RZHRUSFNOTm9nN0k5enlPaUFscGt1QVpnNktGY1dOcVpvSVlFUjlaVnZJZy1UWFdfQXVTa1hIclZ2MTRRalRUdHo4a2hxdGxpRmtDLXlKa0o3UUZVeHFFOVNwV1FLUW5uS09oa0E?oc=5",
-   "date": "2026-11-10"
-  },
-  {
    "cat": "coalition",
    "source": "BC Watershed Security Coalition",
    "title": "NEWS RELEASE: You can&#8217;t build an economic powerhouse without water security- Coalition Responds to Federal Budget 2026",
    "url": "https://watershedsecurity.ca/news-release-federal-budget-2026/",
    "date": "2026-11-05"
-  },
-  {
-   "cat": "media",
-   "source": "Victoria News",
-   "title": "B.C. records unprecedented drought codes during 2026 wildfire season",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcUNNTVJUcUw2dVRIRW5SNzZ0NVhzWlN2VDVLZ3NUVGk3Y041ZVZXYUJyXzZVck9GbExwRllYT2JKT2V0ZWJuakgtZWZEM2Q1dF8yR3JFV3VOYXRhOV8xRnlSZUs0ZjB3bjV0THM5VEUzQkNjc1JwdURnakRGVXgzdlYtZlVXOUgwcjd2bXAtTEZGUDVFOVJiSkVVTThnM2JZVEs1SVRB?oc=5",
-   "date": "2026-10-30"
   },
   {
    "cat": "coalition",
@@ -50,13 +36,6 @@
    "title": "UBCM 2026: Momentum Is Building for Watershed Security in B.C.",
    "url": "https://watershedsecurity.ca/ubcm-2026/",
    "date": "2026-09-24"
-  },
-  {
-   "cat": "media",
-   "source": "Wrangell Sentinel",
-   "title": "Canada, B.C., First Nation all line up in support of mines in transboundary watershed",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEs1M1VyM0EyNjVCNXk2cm9BNEdLeDJ2ZEV6V0hVYV92OUpGRzIxbUI2NW85blJqaV9idVlFSGtNOU55emFBWkpaRGFkbUVFWkZtYjlhbmdMck5JcVc4d29wTG9zVmxQeXdDazh5aWZEeV9NQ0ctdmtINmRvQ1RFZFkzc096YVU5LVV6dlVhNGxtRlBfd3d5aUs5aDZrNGttclgtUWwtdEg5dk50SUJJdlF1cHhXdTY1SDJRYXBUNDI1UQ?oc=5",
-   "date": "2026-09-23"
   },
   {
    "cat": "media",
@@ -87,25 +66,18 @@
    "date": "2026-09-15"
   },
   {
-   "cat": "media",
-   "source": "The Tyee",
-   "title": "As Fish Go Blind, Experts Say BC Isn’t Prepared for Droughts",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jamtMWUZ4THBpMXRlUUdTQmpSdnVBUjF5QU1Kc3ZoMDFsYVJxcUhlYXE0alFrWGRFUFluSmhJTGNYWFJOQ2tMalhMQ0ctOEY1U1cwSU5vT0tHUnM3ekotUlZhVTZLUlNoMnlqOFlR?oc=5",
-   "date": "2026-09-08"
-  },
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "B.C. drought forces volunteers to rescue salmon from drying streams",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTczZ3h3bzNGdG0yV18wQjJtMXpzWFo2d0Mwa0swcWhFcnBmNWZJcU5sZ19JbllQVXBfTkVhTnM4dk9ocHlPMDNuaS0yc21DV3BQWkNKNEJkaVVjcTB5NFFzdXdGam9MS2N4SlNFc0FwdGRPZHVKZlI2ZXBCR3BNdU9RbG5UVWM?oc=5",
-   "date": "2026-09-06"
-  },
-  {
    "cat": "coalition",
    "source": "BC Watershed Security Coalition",
    "title": "Statement: BC-Canada Cooperative Prosperity Agreement",
    "url": "https://watershedsecurity.ca/statement-bc-can-agreement/",
    "date": "2026-08-20"
+  },
+  {
+   "cat": "media",
+   "source": "CBC",
+   "title": "B.C. temporarily rescinds protection order for the Salmon River watershed",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXFkdnVDSkljOWJ0VW84M2o1cEY5dTVDRV9faktQNzhhSldqUXVuY3U5MXl2OGRSaFhaQzlFbXFyNkZJX1czMmpzQkkwR3c3Q2Iwcl9xc3lBZFR3ZkViUTFsemZISU5PcDVDRzB1SXRxVEdmOGIzdXduZzVORU1PQVlsb0otSTdzajVhbDlMTkdFWVlpWUFzNEZXeV9yYWE2N2ZaZXFXdzNDeEk?oc=5",
+   "date": "2026-08-11"
   },
   {
    "cat": "media",
@@ -116,10 +88,17 @@
   },
   {
    "cat": "media",
-   "source": "My East Kootenay Now",
-   "title": "Experts say severe drought is the new normal, and B.C.'s water strategy is stuck in crisis mode",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOGFzRDVDa0FOd29NT0JMVlQ2SlppWU1WQ0NxZlVzR3JJX3ZPTDYyR0RKSnJQSHZZbFZQNXJld29VNkdvOVVXd1F3YTVTZXJ0c29rMkVCd2RzY3BjVm9USm1zRXlPVzlQQUQ1OWIzZXVqWUYyWkh2WFl5YUdSVjd4LVo1TUtSNTJQa0h4c0l6VmdIWS1qblRzVDN4WGplc01uRkxqTm16TERPYUFyTHJHdGxFSnhsbG8ybWd3UnNWTzhDWVhvcHhrZ0h6TWg5T0tzOFNIUFJQRk5SbC1SM0ZRNVpjLU85dw?oc=5",
-   "date": "2026-08-01"
+   "source": "CBC",
+   "title": "B.C. restricts water usage on Salmon River watershed amid 'severe' drought",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzZ3QUxaU0lZOVRTTmR1d2Vua1ZXdzBaNnQ4OEEzbzI2alpKdEFFNEYwVERhV3ZvSUpWaTlxZjJRWWxhYnB0aE0yN3V2ejJyODZQVGRIdHZaZ19MUmZhVEJqdk15OUtadkZ5VEVKYjFxS3BLUWhsdnd2R0paQktXSmlCRkpmRDRUOTlzQ3JWdk82WlBnSWxENDhB?oc=5",
+   "date": "2026-07-28"
+  },
+  {
+   "cat": "media",
+   "source": "CBC",
+   "title": "Part of northeast B.C. back to 'abnormally dry,' with long drought recovery expected",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX09kY3hXOEwxdDAwMFVrd0hXc2pTdDYzclg0WnktRnlxaU1CRmdNVUMyWWlmekFVUEdQOUF1QUNaMkxTeExYZXdKYWh3eVdXWC1OZ3VDeERQTkZ6V1N4YXJNbkVzSk5Od3ZyU1JBbmQyRml4Z0JNbzJTamVRTFl0c3VydHVoSTVDZ1g5aHRrS1V2YlYzYXJ4U0pFWFNsSmxVV05IYmdGX04?oc=5",
+   "date": "2026-07-26"
   },
   {
    "cat": "codeblue",
@@ -143,11 +122,32 @@
    "date": "2026-07-06"
   },
   {
+   "cat": "media",
+   "source": "Canada WaterPortal",
+   "title": "By the Numbers: Building the Workforce Our Watersheds Need",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12MWFnclBWdkRNaFVYeUpabDRobFRNTkZwcGtYc1FDVjJzNERYbzBPVE9HeERaYnBvSldLNElrZFpnNEdXRGo2b1F0UDdhbzB3bTdxdkZ4QVUtRV9wcGREUWczeFlVc0ZYNXhNdDZzeTM?oc=5",
+   "date": "2026-07-02"
+  },
+  {
+   "cat": "media",
+   "source": "CBC",
+   "title": "Surrey slammed for flouting Metro Vancouver water restrictions",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlN6cVZ4dXJ0NGcxb0NuaVo0Uk9YWU5DSTdIY2RUOHVCaFN1STREVjZtNmVMN1lEQlNVbTFFVjg5OXR2OE5tdUw1RjFpck1VZWt4RzFEd1hMUVFnUXlaMEphZm1USGFLNjh3S3V3MkdIb1JjNTM3dWUxYnl5RjQ5NUxCd0RKdnZybm1LaFBhYTE4Qm9XSDlHWTlES2QzTlA2YnAtLUpZTUhaeUk?oc=5",
+   "date": "2026-06-19"
+  },
+  {
    "cat": "coalition",
    "source": "BC Watershed Security Coalition",
    "title": "Media Release: On World Drought Day, BC Coalition Calls for Provincial Action on Drought and Water Scarcity",
    "url": "https://watershedsecurity.ca/media-release-world-drought-day/",
    "date": "2026-06-17"
+  },
+  {
+   "cat": "media",
+   "source": "CBC",
+   "title": "Metro Vancouver to ban lawn watering amid early Stage 2 water restrictions",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHFyanJOTHpFS1N2NFlhNlBra1J1Vk9qYlJmbnZ5WHlONU04R0tQclh3V3VGWVhZdDg0TGNtaUZnazFDYTNVQktWdFBmSVVHYmhqdEZjT3F6QlNfMUg3eC1TUXhqYUlOWjlTWjR6OEJzN21pbEVoTWhHalc0SVhVbTBMc19abl9tTE5ZWEg5b0I0ZVdSWC1sVHk4U1dTOUpnSHc?oc=5",
+   "date": "2026-04-25"
   },
   {
    "cat": "codeblue",
