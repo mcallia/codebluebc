@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-13T12:27:54.802Z",
+ "updated": "2026-12-13T18:24:16.983Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
    "cat": "media",
+   "source": "The Weather Network",
+   "title": "B.C.’s missing mountain snow could become a bigger problem",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORjhILWs3N2ZnTk1BVi1tWGotSVZzYmpjSDZ2VFc0aXl0b3pkZXZvTVFkX2hiSGYwcnI1V2dTVkQ1d19pdC1QaE9TNldBc0MtN0Uwa1Y0SE1vclhTUGtRdFlqaC1ETUhIOFd3aDBycmFWVnJXVENEWXB0bHJyNV9YR1lBLVVLamF6b0QwbzNUUzFSUzJjRlJ6OFBvZjM1djF5bEpsaWZsVjNJbGNNYU5DUl9ndzU?oc=5",
+   "date": "2026-12-13"
+  },
+  {
+   "cat": "media",
    "source": "Yahoo News Canada",
-   "title": "British Columbia's snowpack is running low",
+   "title": "British Columbia's snowpack is running very low for December",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZndod1VBZF9zOHRFd2UwUWxDWjlLazJaZC1XUXdsZmxUdTRuUTE0R3ZfbnhwWlp2TFNXTTdwcTFjQ2lLVFNYM1l3M3hnRmw4enk0N2JRY2ZvVFhHWFBxVmlDLVZtdHZuTVZ6ei16N0xlYmVhSktZYURURHUyR2NPcHhjRmxaZw?oc=5",
    "date": "2026-12-12"
   },
@@ -67,10 +74,10 @@
   },
   {
    "cat": "media",
-   "source": "The Conversation",
+   "source": "Phys.org",
    "title": "How to tackle persistent drought: Lessons from British Columbia",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmFOS3pITEw1ZV91Z1BBck9NNEtYTTBwa1hIWnpKSTBNVVVIZFpjWkNzYVQzOGFJY1dRaFhKcVlVU0lqUmhMRkczYTNseklMVTNLam16TTV2RDhZeVVwXzk0V3ZGTE1GNFNvemN2enpLZVFJb0JuQzZhdXN1ZWQzbXBDMndjczRHMXNLakZLUEJwOEx6dFJfQlBTNm43dw?oc=5",
-   "date": "2026-09-20"
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZWE5SXZUbjdlWk5uR19lcDVfRGtWbkJVdkRCZ0tzVFJvQVY0ZTcxTEVmWjJETjd1VzljV0o4Um9sZFBPUE9XRzF3OW8yclNtX24zUGt0LUFUbC00ZndkSVFmcm5ZbEkxUmRGVzhUTHpEa3k0OUpmRUh3bHp3U0g2NE9R?oc=5",
+   "date": "2026-09-21"
   },
   {
    "cat": "coalition",
@@ -99,13 +106,6 @@
    "title": "Statement: BC-Canada Cooperative Prosperity Agreement",
    "url": "https://watershedsecurity.ca/statement-bc-can-agreement/",
    "date": "2026-08-20"
-  },
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "B.C. temporarily rescinds protection order for the Salmon River watershed",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXFkdnVDSkljOWJ0VW84M2o1cEY5dTVDRV9faktQNzhhSldqUXVuY3U5MXl2OGRSaFhaQzlFbXFyNkZJX1czMmpzQkkwR3c3Q2Iwcl9xc3lBZFR3ZkViUTFsemZISU5PcDVDRzB1SXRxVEdmOGIzdXduZzVORU1PQVlsb0otSTdzajVhbDlMTkdFWVlpWUFzNEZXeV9yYWE2N2ZaZXFXdzNDeEk?oc=5",
-   "date": "2026-08-11"
   },
   {
    "cat": "media",
