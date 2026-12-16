@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-16T12:22:55.499Z",
+ "updated": "2026-12-16T18:19:23.168Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
+  {
+   "cat": "media",
+   "source": "The Cool Down",
+   "title": "Drought and a 70% water-use cut force Christmas tree grower in Canada to choose which plants survive",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVVRPRkJTblNZTFVkVUc2bzlIYVBlaXRLVDhWdFAtemRlUmN2anJ3ZTVRU3djVTZ6OWp6RDJYeU5SbjQtRUg0U2Q2S25pUkJPU0lYczlRLTBNVnA4ZnVSVVFYVXVmVmpNbENMMEl1UFJBVXlfU09la3FYS093T0ZwdDFnQWZlWmVaTEE?oc=5",
+   "date": "2026-12-16"
+  },
   {
    "cat": "media",
    "source": "Yahoo News Canada",
@@ -39,8 +46,8 @@
   },
   {
    "cat": "media",
-   "source": "East Kootenay News Online Weekly",
-   "title": "Online info session on watershed study Dec. 14",
+   "source": "News",
+   "title": "Online info session on watershed study Dec. 14 - e-KNOW.ca",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVG9yaXhVYWNtVkxSbW15amJuX2tlWWxhUC1NelZxUVI1bTFUaUdNS2kxMDBEMEVZcW1RcVJkdUg2ZVNnRGlteVBXYThPTWkzbldaa2l3RWdrRE5pcDNDbmwxMms0Q2prTWJnYWNXYlQ4XzlaU095Z1I0aDdadkJSOVNTREphbW9iNzhza2pDckMyaXhM?oc=5",
    "date": "2026-12-11"
   },
@@ -57,13 +64,6 @@
    "title": "NEWS RELEASE: You can&#8217;t build an economic powerhouse without water security- Coalition Responds to Federal Budget 2026",
    "url": "https://watershedsecurity.ca/news-release-federal-budget-2026/",
    "date": "2026-11-05"
-  },
-  {
-   "cat": "media",
-   "source": "Victoria News",
-   "title": "B.C. records unprecedented drought codes during 2026 wildfire season",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcUNNTVJUcUw2dVRIRW5SNzZ0NVhzWlN2VDVLZ3NUVGk3Y041ZVZXYUJyXzZVck9GbExwRllYT2JKT2V0ZWJuakgtZWZEM2Q1dF8yR3JFV3VOYXRhOV8xRnlSZUs0ZjB3bjV0THM5VEUzQkNjc1JwdURnakRGVXgzdlYtZlVXOUgwcjd2bXAtTEZGUDVFOVJiSkVVTThnM2JZVEs1SVRB?oc=5",
-   "date": "2026-10-30"
   },
   {
    "cat": "coalition",
