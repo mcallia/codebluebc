@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-16T06:25:46.859Z",
+ "updated": "2026-12-16T12:22:55.499Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "Salmon River Watershed Society stresses collaboration over conflict at 1st meeting",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU1BKNkdRaUd5bEgzTmNWRUdWbUZKNm9KT0FuWWxWODZLeVVNV3dHNDdGdGlYT09oa29feVl5TTJFMlZpN29GSU9RSlE4ajY3WTI1aUpFYk9uNE1TNy14YWZjZDlOSGhwMkxWdG1PVmJybkI2eWZaZFQyWUFXRUZqb1Z1Rlo3MmlWVzNnR1pRVDlVejR3dmNBN2JQaVFLTnJDR2tBQjVEcjhzbWE3SDg5X1o4a0ZCSDVrZFY0TW5HSDV5OEp5Yzg1YnVlZnk5TnZwOFFpdnozOA?oc=5",
-   "date": "2026-12-15"
-  },
   {
    "cat": "media",
    "source": "Yahoo News Canada",
    "title": "From B.C. wildfires to Toronto snow: Canada's wildest weather of 2026",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tT0VDdEhGWHJYeldDVmxjM2VtM1A5RlJCaWJrckNMZFpPVHVMbG5vRE8tQ0pFWDNxT1pvaEZRYlNiT1huQUtjMlJ1Y3BhNjBlSGtCZ2NjbHZEczRBR1Vpdm4zSXY2X3VKVXpUMGV2aklGek1wZUE?oc=5",
+   "date": "2026-12-16"
+  },
+  {
+   "cat": "media",
+   "source": "CBC",
+   "title": "Salmon River Watershed Society stresses collaboration over conflict at 1st meeting",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU1BKNkdRaUd5bEgzTmNWRUdWbUZKNm9KT0FuWWxWODZLeVVNV3dHNDdGdGlYT09oa29feVl5TTJFMlZpN29GSU9RSlE4ajY3WTI1aUpFYk9uNE1TNy14YWZjZDlOSGhwMkxWdG1PVmJybkI2eWZaZFQyWUFXRUZqb1Z1Rlo3MmlWVzNnR1pRVDlVejR3dmNBN2JQaVFLTnJDR2tBQjVEcjhzbWE3SDg5X1o4a0ZCSDVrZFY0TW5HSDV5OEp5Yzg1YnVlZnk5TnZwOFFpdnozOA?oc=5",
    "date": "2026-12-15"
   },
   {
@@ -46,13 +46,6 @@
   },
   {
    "cat": "media",
-   "source": "News",
-   "title": "Current drought conditions - Agriculture and Agri-food Canada",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc2RtZHR3NEhNVFBZOXYwQ0hIV19vTTh3NDQ0YVlRem1wcDktaWx2bFAwR1FFek94Q0puSUE4UzdHVy13dmpPTjVUVC0yZEM4Zi1RZHRUSFNOTm9nN0k5enlPaUFscGt1QVpnNktGY1dOcVpvSVlFUjlaVnZJZy1UWFdfQXVTa1hIclZ2MTRRalRUdHo4a2hxdGxpRmtDLXlKa0o3UUZVeHFFOVNwV1FLUW5uS09oa0E?oc=5",
-   "date": "2026-12-10"
-  },
-  {
-   "cat": "media",
    "source": "The Weather Network",
    "title": "Canada, is El Niño coming for your ski season?",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGZnQ2VMaXZNMmFOcXFmZDRWVnAwX2Y4RWF6bnFMZ1F6c1JjYTEyUHhOQ01na05VOXRBWkZ5WnpXUkpNSjJ0MjN0MWU2TEl4ZlNDcmhwTmhlLUpYMy12dDdQbmV3X1A3bmFFMFNXajVubm54VWlxTmprN2RlY09xYTJKZ0MwQ0xtSkloNnNEVzBQc1BZNWdLdV82VS1pRHVwVUhfMHZB?oc=5",
@@ -64,6 +57,13 @@
    "title": "NEWS RELEASE: You can&#8217;t build an economic powerhouse without water security- Coalition Responds to Federal Budget 2026",
    "url": "https://watershedsecurity.ca/news-release-federal-budget-2026/",
    "date": "2026-11-05"
+  },
+  {
+   "cat": "media",
+   "source": "Victoria News",
+   "title": "B.C. records unprecedented drought codes during 2026 wildfire season",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcUNNTVJUcUw2dVRIRW5SNzZ0NVhzWlN2VDVLZ3NUVGk3Y041ZVZXYUJyXzZVck9GbExwRllYT2JKT2V0ZWJuakgtZWZEM2Q1dF8yR3JFV3VOYXRhOV8xRnlSZUs0ZjB3bjV0THM5VEUzQkNjc1JwdURnakRGVXgzdlYtZlVXOUgwcjd2bXAtTEZGUDVFOVJiSkVVTThnM2JZVEs1SVRB?oc=5",
+   "date": "2026-10-30"
   },
   {
    "cat": "coalition",
