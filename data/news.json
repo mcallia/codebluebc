@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:34:45.609Z",
+ "updated": "2026-12-18T06:25:52.576Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
@@ -18,16 +18,16 @@
   },
   {
    "cat": "media",
-   "source": "Yahoo News Canada",
-   "title": "From B.C. wildfires to Toronto snow: Canada's wildest weather of 2026",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tT0VDdEhGWHJYeldDVmxjM2VtM1A5RlJCaWJrckNMZFpPVHVMbG5vRE8tQ0pFWDNxT1pvaEZRYlNiT1huQUtjMlJ1Y3BhNjBlSGtCZ2NjbHZEczRBR1Vpdm4zSXY2X3VKVXpUMGV2aklGek1wZUE?oc=5",
-   "date": "2026-12-16"
-  },
-  {
-   "cat": "media",
    "source": "CBC",
    "title": "Salmon River Watershed Society stresses collaboration over conflict at 1st meeting",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU1BKNkdRaUd5bEgzTmNWRUdWbUZKNm9KT0FuWWxWODZLeVVNV3dHNDdGdGlYT09oa29feVl5TTJFMlZpN29GSU9RSlE4ajY3WTI1aUpFYk9uNE1TNy14YWZjZDlOSGhwMkxWdG1PVmJybkI2eWZaZFQyWUFXRUZqb1Z1Rlo3MmlWVzNnR1pRVDlVejR3dmNBN2JQaVFLTnJDR2tBQjVEcjhzbWE3SDg5X1o4a0ZCSDVrZFY0TW5HSDV5OEp5Yzg1YnVlZnk5TnZwOFFpdnozOA?oc=5",
+   "date": "2026-12-15"
+  },
+  {
+   "cat": "media",
+   "source": "Yahoo News Canada",
+   "title": "From B.C. wildfires to Toronto snow: Canada's wildest weather of 2026",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tT0VDdEhGWHJYeldDVmxjM2VtM1A5RlJCaWJrckNMZFpPVHVMbG5vRE8tQ0pFWDNxT1pvaEZRYlNiT1huQUtjMlJ1Y3BhNjBlSGtCZ2NjbHZEczRBR1Vpdm4zSXY2X3VKVXpUMGV2aklGek1wZUE?oc=5",
    "date": "2026-12-15"
   },
   {
@@ -57,6 +57,13 @@
    "title": "Online info session on watershed study Dec. 14 - e-KNOW.ca",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVG9yaXhVYWNtVkxSbW15amJuX2tlWWxhUC1NelZxUVI1bTFUaUdNS2kxMDBEMEVZcW1RcVJkdUg2ZVNnRGlteVBXYThPTWkzbldaa2l3RWdrRE5pcDNDbmwxMms0Q2prTWJnYWNXYlQ4XzlaU095Z1I0aDdadkJSOVNTREphbW9iNzhza2pDckMyaXhM?oc=5",
    "date": "2026-12-11"
+  },
+  {
+   "cat": "media",
+   "source": "News",
+   "title": "Report focuses on water pollution in key U.S./Canada watershed - e-KNOW.ca",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjFzTzhrOU1MU2FPc3I0SVVmSWN4VzFnOUpmRWJNdGlmcTlZRWlFREtLaXlBRlpKdkpaNlVVTmRwVXlXMmVjSHVDbHpkRGxfc1YzNU96YW0tOVdNTHNTN29HYmZlYUprcUpSQkVHaDRlRkd2RFNRajAwMW1yQU9QTHNXdFZqaVhFSjRIUjM5cGM1TzNRbDl6SGl4YjU4V0pHU04zX1JjQUlpZw?oc=5",
+   "date": "2026-11-28"
   },
   {
    "cat": "coalition",
@@ -134,13 +141,6 @@
    "title": "Experts on drought in BC",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04QWhMSG55d2t3WkppWE11djIwcjRoc2U3c2o0dTR5dm5nX3F1MUFZYXplYVNiZDhiOTdraEJZN19lMFFDR1lIMmR4WDJEMVZDbUNNS3otRXFTVXh1ZmJNNXQ1Qjk1c0U1ZkU2dE1zYw?oc=5",
    "date": "2026-07-15"
-  },
-  {
-   "cat": "media",
-   "source": "BC Gov News",
-   "title": "Work underway on three conservation planning projects",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBON1luUVFHOG04d2tnUVBTZDZRenFkX0szRHpFbF90aWhqN2FnN2xfUXBrdlJqVmVnMHhFRHlBeTYzbTRKRV9SNFpWTU4zQWduUVRNekJVWkVTNUp3OExxOQ?oc=5",
-   "date": "2026-07-06"
   },
   {
    "cat": "coalition",
