@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-18T12:22:49.732Z",
+ "updated": "2026-12-18T18:21:31.089Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
+  {
+   "cat": "media",
+   "source": "Nature World News",
+   "title": "Environment Canada Names Its Top 10 Weather Stories of 2026, Led by B.C. Drought and Wildfire",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMzVkRk9STEVzOG9RaHNhVHRZaEI4SDZxVVduaHRZV2lnNEJYMnd0M1Z3c0IxRFZVNDB0NnhkZ1FwTDUzU3RSRHZnUVBTa2xaOUxyenhXTlRqdThzekYxd1VjOTVMQkwxQktVcWxPZnVpeDg1UDJfT0JvTTJ1VVlZb0hpMEJ0RzlDa25BdFlQX2QzVU5hbXFObkhJMlNZSlRyVzZodmZQS0c4MkQ0WEZIcVpMRTQ5QzBJc0xWUFd2ck00RVIyd1NoWEJJYV9yRGtLWUQ2UkJ3TQ?oc=5",
+   "date": "2026-12-17"
+  },
   {
    "cat": "media",
    "source": "The Cool Down",
@@ -45,13 +52,6 @@
    "date": "2026-12-12"
   },
   {
-   "cat": "media",
-   "source": "News",
-   "title": "Online info session on watershed study Dec. 14 - e-KNOW.ca",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVG9yaXhVYWNtVkxSbW15amJuX2tlWWxhUC1NelZxUVI1bTFUaUdNS2kxMDBEMEVZcW1RcVJkdUg2ZVNnRGlteVBXYThPTWkzbldaa2l3RWdrRE5pcDNDbmwxMms0Q2prTWJnYWNXYlQ4XzlaU095Z1I0aDdadkJSOVNTREphbW9iNzhza2pDckMyaXhM?oc=5",
-   "date": "2026-12-11"
-  },
-  {
    "cat": "coalition",
    "source": "BC Watershed Security Coalition",
    "title": "NEWS RELEASE: You can&#8217;t build an economic powerhouse without water security- Coalition Responds to Federal Budget 2026",
@@ -81,10 +81,10 @@
   },
   {
    "cat": "media",
-   "source": "Phys.org",
+   "source": "The Conversation",
    "title": "How to tackle persistent drought: Lessons from British Columbia",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZWE5SXZUbjdlWk5uR19lcDVfRGtWbkJVdkRCZ0tzVFJvQVY0ZTcxTEVmWjJETjd1VzljV0o4Um9sZFBPUE9XRzF3OW8yclNtX24zUGt0LUFUbC00ZndkSVFmcm5ZbEkxUmRGVzhUTHpEa3k0OUpmRUh3bHp3U0g2NE9R?oc=5",
-   "date": "2026-09-21"
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmFOS3pITEw1ZV91Z1BBck9NNEtYTTBwa1hIWnpKSTBNVVVIZFpjWkNzYVQzOGFJY1dRaFhKcVlVU0lqUmhMRkczYTNseklMVTNLam16TTV2RDhZeVVwXzk0V3ZGTE1GNFNvemN2enpLZVFJb0JuQzZhdXN1ZWQzbXBDMndjczRHMXNLakZLUEJwOEx6dFJfQlBTNm43dw?oc=5",
+   "date": "2026-09-20"
   },
   {
    "cat": "coalition",
