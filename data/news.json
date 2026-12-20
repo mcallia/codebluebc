@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:35:21.891Z",
+ "updated": "2026-12-20T06:24:46.467Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
@@ -8,13 +8,6 @@
    "title": "Environment Canada Names Its Top 10 Weather Stories of 2026, Led by B.C. Drought and Wildfire",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMzVkRk9STEVzOG9RaHNhVHRZaEI4SDZxVVduaHRZV2lnNEJYMnd0M1Z3c0IxRFZVNDB0NnhkZ1FwTDUzU3RSRHZnUVBTa2xaOUxyenhXTlRqdThzekYxd1VjOTVMQkwxQktVcWxPZnVpeDg1UDJfT0JvTTJ1VVlZb0hpMEJ0RzlDa25BdFlQX2QzVU5hbXFObkhJMlNZSlRyVzZodmZQS0c4MkQ0WEZIcVpMRTQ5QzBJc0xWUFd2ck00RVIyd1NoWEJJYV9yRGtLWUQ2UkJ3TQ?oc=5",
    "date": "2026-12-17"
-  },
-  {
-   "cat": "media",
-   "source": "The Cool Down",
-   "title": "Drought and a 70% water-use cut force Christmas tree grower in Canada to choose which plants survive",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVVRPRkJTblNZTFVkVUc2bzlIYVBlaXRLVDhWdFAtemRlUmN2anJ3ZTVRU3djVTZ6OWp6RDJYeU5SbjQtRUg0U2Q2S25pUkJPU0lYczlRLTBNVnA4ZnVSVVFYVXVmVmpNbENMMEl1UFJBVXlfU09la3FYS093T0ZwdDFnQWZlWmVaTEE?oc=5",
-   "date": "2026-12-16"
   },
   {
    "cat": "media",
@@ -53,10 +46,17 @@
   },
   {
    "cat": "media",
+   "source": "CBC",
+   "title": "Drought kills off some Christmas trees in Interior B.C., raising fears for future seasons",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmVlOHhFZTBKUnpRRmpLbFo1bTlmb29tS2FiWWNmbzExNmtoNm95MVNUQWtjZUFQSzJDYzVIbmk0TjVteHFleG8tMFB0bmFPZjNxbFMwQU9Yd0RUNVR0WDJ0amRmY1BXYVlpZzhtbS05M2hVM29JUEpCZ0lWU19HWVZsYVN1T0VmZlJwZmhMQnJxXzA2LUdzQW5BZkkyQU14aFE?oc=5",
+   "date": "2026-12-12"
+  },
+  {
+   "cat": "media",
    "source": "East Kootenay News Online Weekly",
-   "title": "Report focuses on water pollution in key U.S./Canada watershed",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjFzTzhrOU1MU2FPc3I0SVVmSWN4VzFnOUpmRWJNdGlmcTlZRWlFREtLaXlBRlpKdkpaNlVVTmRwVXlXMmVjSHVDbHpkRGxfc1YzNU96YW0tOVdNTHNTN29HYmZlYUprcUpSQkVHaDRlRkd2RFNRajAwMW1yQU9QTHNXdFZqaVhFSjRIUjM5cGM1TzNRbDl6SGl4YjU4V0pHU04zX1JjQUlpZw?oc=5",
-   "date": "2026-11-28"
+   "title": "Online info session on watershed study Dec. 14",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVG9yaXhVYWNtVkxSbW15amJuX2tlWWxhUC1NelZxUVI1bTFUaUdNS2kxMDBEMEVZcW1RcVJkdUg2ZVNnRGlteVBXYThPTWkzbldaa2l3RWdrRE5pcDNDbmwxMms0Q2prTWJnYWNXYlQ4XzlaU095Z1I0aDdadkJSOVNTREphbW9iNzhza2pDckMyaXhM?oc=5",
+   "date": "2026-12-11"
   },
   {
    "cat": "coalition",
