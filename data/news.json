@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:24:11.433Z",
+ "updated": "2026-12-21T18:21:16.163Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
@@ -14,13 +14,6 @@
    "source": "CBC",
    "title": "Salmon River Watershed Society stresses collaboration over conflict at 1st meeting",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU1BKNkdRaUd5bEgzTmNWRUdWbUZKNm9KT0FuWWxWODZLeVVNV3dHNDdGdGlYT09oa29feVl5TTJFMlZpN29GSU9RSlE4ajY3WTI1aUpFYk9uNE1TNy14YWZjZDlOSGhwMkxWdG1PVmJybkI2eWZaZFQyWUFXRUZqb1Z1Rlo3MmlWVzNnR1pRVDlVejR3dmNBN2JQaVFLTnJDR2tBQjVEcjhzbWE3SDg5X1o4a0ZCSDVrZFY0TW5HSDV5OEp5Yzg1YnVlZnk5TnZwOFFpdnozOA?oc=5",
-   "date": "2026-12-15"
-  },
-  {
-   "cat": "media",
-   "source": "Yahoo News Canada",
-   "title": "From B.C. wildfires to Toronto snow: Canada's wildest weather of 2026",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tT0VDdEhGWHJYeldDVmxjM2VtM1A5RlJCaWJrckNMZFpPVHVMbG5vRE8tQ0pFWDNxT1pvaEZRYlNiT1huQUtjMlJ1Y3BhNjBlSGtCZ2NjbHZEczRBR1Vpdm4zSXY2X3VKVXpUMGV2aklGek1wZUE?oc=5",
    "date": "2026-12-15"
   },
   {
@@ -102,17 +95,17 @@
   },
   {
    "cat": "media",
+   "source": "CBC",
+   "title": "B.C. temporarily rescinds protection order for the Salmon River watershed",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXFkdnVDSkljOWJ0VW84M2o1cEY5dTVDRV9faktQNzhhSldqUXVuY3U5MXl2OGRSaFhaQzlFbXFyNkZJX1czMmpzQkkwR3c3Q2Iwcl9xc3lBZFR3ZkViUTFsemZISU5PcDVDRzB1SXRxVEdmOGIzdXduZzVORU1PQVlsb0otSTdzajVhbDlMTkdFWVlpWUFzNEZXeV9yYWE2N2ZaZXFXdzNDeEk?oc=5",
+   "date": "2026-08-11"
+  },
+  {
+   "cat": "media",
    "source": "Canada WaterPortal",
    "title": "Effects of Drought on Salmon in British Columbia Rivers",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4U3k1eHZ4TWxxU3NuWFh5Ym52UVZUSTM1TjNaT1I0NzJfN3NBU3FzMjNUeF9XNVM4b3BCbVVVR2U5bHBuVzA2VUhn?oc=5",
    "date": "2026-08-05"
-  },
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "B.C. restricts water usage on Salmon River watershed amid 'severe' drought",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzZ3QUxaU0lZOVRTTmR1d2Vua1ZXdzBaNnQ4OEEzbzI2alpKdEFFNEYwVERhV3ZvSUpWaTlxZjJRWWxhYnB0aE0yN3V2ejJyODZQVGRIdHZaZ19MUmZhVEJqdk15OUtadkZ5VEVKYjFxS3BLUWhsdnd2R0paQktXSmlCRkpmRDRUOTlzQ3JWdk82WlBnSWxENDhB?oc=5",
-   "date": "2026-07-28"
   },
   {
    "cat": "codeblue",
@@ -141,6 +134,13 @@
    "title": "Work underway on three conservation planning projects",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBON1luUVFHOG04d2tnUVBTZDZRenFkX0szRHpFbF90aWhqN2FnN2xfUXBrdlJqVmVnMHhFRHlBeTYzbTRKRV9SNFpWTU4zQWduUVRNekJVWkVTNUp3OExxOQ?oc=5",
    "date": "2026-07-06"
+  },
+  {
+   "cat": "media",
+   "source": "Canada WaterPortal",
+   "title": "By the Numbers: Building the Workforce Our Watersheds Need",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12MWFnclBWdkRNaFVYeUpabDRobFRNTkZwcGtYc1FDVjJzNERYbzBPVE9HeERaYnBvSldLNElrZFpnNEdXRGo2b1F0UDdhbzB3bTdxdkZ4QVUtRV9wcGREUWczeFlVc0ZYNXhNdDZzeTM?oc=5",
+   "date": "2026-07-02"
   },
   {
    "cat": "coalition",
