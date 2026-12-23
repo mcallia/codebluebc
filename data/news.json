@@ -1,12 +1,19 @@
 {
- "updated": "2026-12-22T18:21:12.088Z",
+ "updated": "2026-12-23T00:36:06.018Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
    "cat": "media",
-   "source": "Chilliwack Progress",
+   "source": "Penticton Western News",
    "title": "B.C. drought, wildfires to flooding make 2026 Top 10 in Canadian weather stories",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzhKQmJGejNGRldZNTdVeWZ4OUdjNjFscGs1dlpRUUJoUUYtTUJZLW4tek9xQnM3cncwMlBjbGxLdW9OcWFhS1d3ZkRFVWpnd19XZTltRTZOem5TdnFRcDNLLVZvSDl1aF9fMkRLbV8xV2pCakNITTR2Mk5lWGc4UkFoZWE4bGUyM21nMDFpMjh6V2VjZHBLUTN0VGhZdk96aTZSYkNXTlItMXBBQ2kyRWF2YUw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQVpiQXFhcm4wQjRYUUpYQzEwMVdCWFk2MGxua2xoMXdNaG5LUlBHQnY0NHR0cmFwdnV5Sy1nenEwWWpvQVM4ejgydzVRLU11NGVJd0llRE5VX19vcXV1VkdkV1JzUjRSVDBDLUhDUHpmcXprRHp6NUlMeFlzdUNPbHUxTTQtLWlQY3ZTQ0czQ29JRWZkM1dDVFVGaWNnaDlHTmhyVFhvSG5iSlZuM3hDY1ZWUEVJcC05SW5saXJQN1I?oc=5",
+   "date": "2026-12-22"
+  },
+  {
+   "cat": "media",
+   "source": "CBC",
+   "title": "Okanagan farmers prepare to scale back next year's harvest as drought conditions persist",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOV8xUHlBTi1PVHFnZmY4aWVzN3JldkNlcjFXejFPUkVYTnZQbldrZVVXbnpGei1sWGM3WlNxNERTZXR2S05IamlRUDFCQVotMGZtNnduamg3V2FYNVhBd1ByUEgtU3VlelZ1QXZiMklOcGZ2d0NxRTUwNHJKM2FXSnFZZkt1WUdDbVpMRW1LTU9Uam5KYVhxZmpqOGV6RU94VkdaT0l3S0FCUmlH?oc=5",
    "date": "2026-12-22"
   },
   {
@@ -42,13 +49,6 @@
    "source": "Yahoo News Canada",
    "title": "British Columbia's snowpack is running very low for December",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZndod1VBZF9zOHRFd2UwUWxDWjlLazJaZC1XUXdsZmxUdTRuUTE0R3ZfbnhwWlp2TFNXTTdwcTFjQ2lLVFNYM1l3M3hnRmw4enk0N2JRY2ZvVFhHWFBxVmlDLVZtdHZuTVZ6ei16N0xlYmVhSktZYURURHUyR2NPcHhjRmxaZw?oc=5",
-   "date": "2026-12-12"
-  },
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "Drought kills off some Christmas trees in Interior B.C., raising fears for future seasons",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmVlOHhFZTBKUnpRRmpLbFo1bTlmb29tS2FiWWNmbzExNmtoNm95MVNUQWtjZUFQSzJDYzVIbmk0TjVteHFleG8tMFB0bmFPZjNxbFMwQU9Yd0RUNVR0WDJ0amRmY1BXYVlpZzhtbS05M2hVM29JUEpCZ0lWU19HWVZsYVN1T0VmZlJwZmhMQnJxXzA2LUdzQW5BZkkyQU14aFE?oc=5",
    "date": "2026-12-12"
   },
   {
