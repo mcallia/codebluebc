@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T00:36:06.018Z",
+ "updated": "2026-12-23T06:27:39.404Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
    "cat": "media",
-   "source": "Penticton Western News",
+   "source": "Nanaimo News Bulletin",
    "title": "B.C. drought, wildfires to flooding make 2026 Top 10 in Canadian weather stories",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQVpiQXFhcm4wQjRYUUpYQzEwMVdCWFk2MGxua2xoMXdNaG5LUlBHQnY0NHR0cmFwdnV5Sy1nenEwWWpvQVM4ejgydzVRLU11NGVJd0llRE5VX19vcXV1VkdkV1JzUjRSVDBDLUhDUHpmcXprRHp6NUlMeFlzdUNPbHUxTTQtLWlQY3ZTQ0czQ29JRWZkM1dDVFVGaWNnaDlHTmhyVFhvSG5iSlZuM3hDY1ZWUEVJcC05SW5saXJQN1I?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGtqeXNMMlNtSzBCMUY1ck95SGVWelpsUFFUY3VQZU1saFUwS2ttMnh3enVRb3ZNX2lMM1RkeFlWUFRIXzIzZ19rTVRNcUpwTU1RdHp5VHNlTG10TnZybTBzQzhTeTAyWkdJZ3Q4MThlMUpzU0ZTWVJvM3pieXFyZEpDaDF5ZGRmdHBObDN1TXBIemM1dFZOMl9YV0RubHFTQUw3b2lPajhOT2JVS0ltYkR6QnktbzJGT0E?oc=5",
    "date": "2026-12-22"
   },
   {
@@ -22,13 +22,6 @@
    "title": "Environment Canada Names Its Top 10 Weather Stories of 2026, Led by B.C. Drought and Wildfire",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMzVkRk9STEVzOG9RaHNhVHRZaEI4SDZxVVduaHRZV2lnNEJYMnd0M1Z3c0IxRFZVNDB0NnhkZ1FwTDUzU3RSRHZnUVBTa2xaOUxyenhXTlRqdThzekYxd1VjOTVMQkwxQktVcWxPZnVpeDg1UDJfT0JvTTJ1VVlZb0hpMEJ0RzlDa25BdFlQX2QzVU5hbXFObkhJMlNZSlRyVzZodmZQS0c4MkQ0WEZIcVpMRTQ5QzBJc0xWUFd2ck00RVIyd1NoWEJJYV9yRGtLWUQ2UkJ3TQ?oc=5",
    "date": "2026-12-17"
-  },
-  {
-   "cat": "media",
-   "source": "Yahoo News Canada",
-   "title": "From B.C. wildfires to Toronto snow: Canada's wildest weather of 2026",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tT0VDdEhGWHJYeldDVmxjM2VtM1A5RlJCaWJrckNMZFpPVHVMbG5vRE8tQ0pFWDNxT1pvaEZRYlNiT1huQUtjMlJ1Y3BhNjBlSGtCZ2NjbHZEczRBR1Vpdm4zSXY2X3VKVXpUMGV2aklGek1wZUE?oc=5",
-   "date": "2026-12-16"
   },
   {
    "cat": "media",
@@ -50,13 +43,6 @@
    "title": "British Columbia's snowpack is running very low for December",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZndod1VBZF9zOHRFd2UwUWxDWjlLazJaZC1XUXdsZmxUdTRuUTE0R3ZfbnhwWlp2TFNXTTdwcTFjQ2lLVFNYM1l3M3hnRmw4enk0N2JRY2ZvVFhHWFBxVmlDLVZtdHZuTVZ6ei16N0xlYmVhSktZYURURHUyR2NPcHhjRmxaZw?oc=5",
    "date": "2026-12-12"
-  },
-  {
-   "cat": "media",
-   "source": "News",
-   "title": "Online info session on watershed study Dec. 14 - e-KNOW.ca",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVG9yaXhVYWNtVkxSbW15amJuX2tlWWxhUC1NelZxUVI1bTFUaUdNS2kxMDBEMEVZcW1RcVJkdUg2ZVNnRGlteVBXYThPTWkzbldaa2l3RWdrRE5pcDNDbmwxMms0Q2prTWJnYWNXYlQ4XzlaU095Z1I0aDdadkJSOVNTREphbW9iNzhza2pDckMyaXhM?oc=5",
-   "date": "2026-12-11"
   },
   {
    "cat": "coalition",
@@ -141,6 +127,20 @@
    "title": "Urging people, businesses to conserve water",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hMy1YQmlnU0hFd0tFWGVBM3h1YU16d2FxUUQ0OU5NZlRVLWVwNXVDWFpOSTROd2t2eEtWZ3Zzem43cVY4czlZTFoyWHV0UGNLSTNjc0h0eGpqUnVsVDRPRA?oc=5",
    "date": "2026-07-14"
+  },
+  {
+   "cat": "media",
+   "source": "BC Gov News",
+   "title": "Work underway on three conservation planning projects",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBON1luUVFHOG04d2tnUVBTZDZRenFkX0szRHpFbF90aWhqN2FnN2xfUXBrdlJqVmVnMHhFRHlBeTYzbTRKRV9SNFpWTU4zQWduUVRNekJVWkVTNUp3OExxOQ?oc=5",
+   "date": "2026-07-06"
+  },
+  {
+   "cat": "media",
+   "source": "Canada WaterPortal",
+   "title": "By the Numbers: Building the Workforce Our Watersheds Need",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12MWFnclBWdkRNaFVYeUpabDRobFRNTkZwcGtYc1FDVjJzNERYbzBPVE9HeERaYnBvSldLNElrZFpnNEdXRGo2b1F0UDdhbzB3bTdxdkZ4QVUtRV9wcGREUWczeFlVc0ZYNXhNdDZzeTM?oc=5",
+   "date": "2026-07-02"
   },
   {
    "cat": "coalition",
