@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T06:27:10.312Z",
+ "updated": "2026-12-24T12:23:51.485Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
    "cat": "media",
-   "source": "Nanaimo News Bulletin",
+   "source": "Abbotsford News",
    "title": "B.C. drought, wildfires to flooding make 2026 Top 10 in Canadian weather stories",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGtqeXNMMlNtSzBCMUY1ck95SGVWelpsUFFUY3VQZU1saFUwS2ttMnh3enVRb3ZNX2lMM1RkeFlWUFRIXzIzZ19rTVRNcUpwTU1RdHp5VHNlTG10TnZybTBzQzhTeTAyWkdJZ3Q4MThlMUpzU0ZTWVJvM3pieXFyZEpDaDF5ZGRmdHBObDN1TXBIemM1dFZOMl9YV0RubHFTQUw3b2lPajhOT2JVS0ltYkR6QnktbzJGT0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2tuRDJDSHhBODYxWExHUkM1UVBkQjE2MUlLMi1xQXZxV3FzeVBjWTNSR1lQdFhqMDhXM0Z3LTA5bWRrWnVYWUlBLUVNQUdIVm56QXhuVm55QmpwQ2lGNE01SUx4U0FuaXZwTTBkc0hwTzBrcVJ1dHpqOFIzRTJmcHJWV2R2dm1XeTJyWmVSdFEtTlR4S1lUZ0dkUjBGRm43ZVFld1VHMVRPSHIxR3NJMg?oc=5",
    "date": "2026-12-22"
   },
   {
@@ -50,6 +50,13 @@
    "title": "Report focuses on water pollution in key U.S./Canada watershed",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjFzTzhrOU1MU2FPc3I0SVVmSWN4VzFnOUpmRWJNdGlmcTlZRWlFREtLaXlBRlpKdkpaNlVVTmRwVXlXMmVjSHVDbHpkRGxfc1YzNU96YW0tOVdNTHNTN29HYmZlYUprcUpSQkVHaDRlRkd2RFNRajAwMW1yQU9QTHNXdFZqaVhFSjRIUjM5cGM1TzNRbDl6SGl4YjU4V0pHU04zX1JjQUlpZw?oc=5",
    "date": "2026-11-28"
+  },
+  {
+   "cat": "media",
+   "source": "The Weather Network",
+   "title": "Canada, is El Niño coming for your ski season?",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGZnQ2VMaXZNMmFOcXFmZDRWVnAwX2Y4RWF6bnFMZ1F6c1JjYTEyUHhOQ01na05VOXRBWkZ5WnpXUkpNSjJ0MjN0MWU2TEl4ZlNDcmhwTmhlLUpYMy12dDdQbmV3X1A3bmFFMFNXajVubm54VWlxTmprN2RlY09xYTJKZ0MwQ0xtSkloNnNEVzBQc1BZNWdLdV82VS1pRHVwVUhfMHZB?oc=5",
+   "date": "2026-11-27"
   },
   {
    "cat": "coalition",
@@ -99,13 +106,6 @@
    "title": "Media Release: Sovereignty starts upstream: nine in ten British Columbians say fresh water is a matter of national security",
    "url": "https://watershedsecurity.ca/sovereignty-polling-september-2026/",
    "date": "2026-09-15"
-  },
-  {
-   "cat": "media",
-   "source": "The Tyee",
-   "title": "As Fish Go Blind, Experts Say BC Isn’t Prepared for Droughts",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jamtMWUZ4THBpMXRlUUdTQmpSdnVBUjF5QU1Kc3ZoMDFsYVJxcUhlYXE0alFrWGRFUFluSmhJTGNYWFJOQ2tMalhMQ0ctOEY1U1cwSU5vT0tHUnM3ekotUlZhVTZLUlNoMnlqOFlR?oc=5",
-   "date": "2026-09-08"
   },
   {
    "cat": "coalition",
