@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:35:32.615Z",
+ "updated": "2026-12-24T06:27:10.312Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
@@ -15,6 +15,13 @@
    "title": "Okanagan farmers prepare to scale back next year's harvest as drought conditions persist",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOV8xUHlBTi1PVHFnZmY4aWVzN3JldkNlcjFXejFPUkVYTnZQbldrZVVXbnpGei1sWGM3WlNxNERTZXR2S05IamlRUDFCQVotMGZtNnduamg3V2FYNVhBd1ByUEgtU3VlelZ1QXZiMklOcGZ2d0NxRTUwNHJKM2FXSnFZZkt1WUdDbVpMRW1LTU9Uam5KYVhxZmpqOGV6RU94VkdaT0l3S0FCUmlH?oc=5",
    "date": "2026-12-22"
+  },
+  {
+   "cat": "media",
+   "source": "Yahoo News Canada",
+   "title": "From B.C. wildfires to Toronto snow: Canada's wildest weather of 2026",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tT0VDdEhGWHJYeldDVmxjM2VtM1A5RlJCaWJrckNMZFpPVHVMbG5vRE8tQ0pFWDNxT1pvaEZRYlNiT1huQUtjMlJ1Y3BhNjBlSGtCZ2NjbHZEczRBR1Vpdm4zSXY2X3VKVXpUMGV2aklGek1wZUE?oc=5",
+   "date": "2026-12-16"
   },
   {
    "cat": "media",
@@ -36,6 +43,13 @@
    "title": "British Columbia's snowpack is running very low for December",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZndod1VBZF9zOHRFd2UwUWxDWjlLazJaZC1XUXdsZmxUdTRuUTE0R3ZfbnhwWlp2TFNXTTdwcTFjQ2lLVFNYM1l3M3hnRmw4enk0N2JRY2ZvVFhHWFBxVmlDLVZtdHZuTVZ6ei16N0xlYmVhSktZYURURHUyR2NPcHhjRmxaZw?oc=5",
    "date": "2026-12-12"
+  },
+  {
+   "cat": "media",
+   "source": "East Kootenay News Online Weekly",
+   "title": "Report focuses on water pollution in key U.S./Canada watershed",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjFzTzhrOU1MU2FPc3I0SVVmSWN4VzFnOUpmRWJNdGlmcTlZRWlFREtLaXlBRlpKdkpaNlVVTmRwVXlXMmVjSHVDbHpkRGxfc1YzNU96YW0tOVdNTHNTN29HYmZlYUprcUpSQkVHaDRlRkd2RFNRajAwMW1yQU9QTHNXdFZqaVhFSjRIUjM5cGM1TzNRbDl6SGl4YjU4V0pHU04zX1JjQUlpZw?oc=5",
+   "date": "2026-11-28"
   },
   {
    "cat": "coalition",
@@ -87,18 +101,18 @@
    "date": "2026-09-15"
   },
   {
+   "cat": "media",
+   "source": "The Tyee",
+   "title": "As Fish Go Blind, Experts Say BC Isn’t Prepared for Droughts",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jamtMWUZ4THBpMXRlUUdTQmpSdnVBUjF5QU1Kc3ZoMDFsYVJxcUhlYXE0alFrWGRFUFluSmhJTGNYWFJOQ2tMalhMQ0ctOEY1U1cwSU5vT0tHUnM3ekotUlZhVTZLUlNoMnlqOFlR?oc=5",
+   "date": "2026-09-08"
+  },
+  {
    "cat": "coalition",
    "source": "BC Watershed Security Coalition",
    "title": "Statement: BC-Canada Cooperative Prosperity Agreement",
    "url": "https://watershedsecurity.ca/statement-bc-can-agreement/",
    "date": "2026-08-20"
-  },
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "B.C. temporarily rescinds protection order for the Salmon River watershed",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXFkdnVDSkljOWJ0VW84M2o1cEY5dTVDRV9faktQNzhhSldqUXVuY3U5MXl2OGRSaFhaQzlFbXFyNkZJX1czMmpzQkkwR3c3Q2Iwcl9xc3lBZFR3ZkViUTFsemZISU5PcDVDRzB1SXRxVEdmOGIzdXduZzVORU1PQVlsb0otSTdzajVhbDlMTkdFWVlpWUFzNEZXeV9yYWE2N2ZaZXFXdzNDeEk?oc=5",
-   "date": "2026-08-11"
   },
   {
    "cat": "media",
@@ -127,20 +141,6 @@
    "title": "Urging people, businesses to conserve water",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hMy1YQmlnU0hFd0tFWGVBM3h1YU16d2FxUUQ0OU5NZlRVLWVwNXVDWFpOSTROd2t2eEtWZ3Zzem43cVY4czlZTFoyWHV0UGNLSTNjc0h0eGpqUnVsVDRPRA?oc=5",
    "date": "2026-07-14"
-  },
-  {
-   "cat": "media",
-   "source": "BC Gov News",
-   "title": "Work underway on three conservation planning projects",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBON1luUVFHOG04d2tnUVBTZDZRenFkX0szRHpFbF90aWhqN2FnN2xfUXBrdlJqVmVnMHhFRHlBeTYzbTRKRV9SNFpWTU4zQWduUVRNekJVWkVTNUp3OExxOQ?oc=5",
-   "date": "2026-07-06"
-  },
-  {
-   "cat": "media",
-   "source": "Canada WaterPortal",
-   "title": "By the Numbers: Building the Workforce Our Watersheds Need",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12MWFnclBWdkRNaFVYeUpabDRobFRNTkZwcGtYc1FDVjJzNERYbzBPVE9HeERaYnBvSldLNElrZFpnNEdXRGo2b1F0UDdhbzB3bTdxdkZ4QVUtRV9wcGREUWczeFlVc0ZYNXhNdDZzeTM?oc=5",
-   "date": "2026-07-02"
   },
   {
    "cat": "coalition",
