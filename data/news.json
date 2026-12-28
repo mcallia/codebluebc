@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-27T18:20:13.801Z",
+ "updated": "2026-12-28T00:38:53.856Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
    "cat": "media",
-   "source": "Vernon Morning Star",
+   "source": "Kelowna Capital News",
    "title": "Drought and wildfires in southern B.C. named top weather story of 2026",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm1yaXVuU3R3MlJaMy1BUHFHbUVhZzFTMWFTeHFlWVQ4X3BJTW5wZTFzenQ1Rm9LQUZLNXlnbTFDUmh4dHV6VnBRbURtOVZQLWZhNFdLN2djRXE0NlJpUkxlQkwwWFdtRkFvSnV6cDRHVmJMZXY3S2szaDg0aS1pNzVqdm9mNTdKc0R2bmZQcVVidGt6TGlVVGdIRzBnbnd3V1I3Z1EwM3hEeXROLWhxVA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdFNnOURmTXVneExDTS1SREl4aDZiakEtXzRjaG1xZFMzV1FZUnBQdlZIcDk0UGpBLTdzLWdjaWc0RWNrTkpQUUVZZEgza1ZwR2VudzNGQXhoSkZ2LWhaSzBDSXphSlgyanVhLTlmVGpsWDNzMkpia0ExZTM2ZGEtZEQ1Y2dvM0tHMHVBQUFxRlZzYnljRTJSNEdyLXc2R1FOa3Z5emd4YTNuQVhH?oc=5",
    "date": "2026-12-25"
   },
   {
    "cat": "media",
-   "source": "Williams Lake Tribune",
+   "source": "Nanaimo News Bulletin",
    "title": "B.C. drought, wildfires to flooding make 2026 Top 10 in Canadian weather stories",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObWlPbkhtcXZtNVJjemtPRExWanNXTFlPT3ZKWGlDT0xqSmNDdjFQMHBTNkluOTFSaEl0QW54Q3ZZYUpBZ3VIZE1VRk5fQmJNRU5wb01aQUItOVdkTW9nNnJObE95ck14S3Bfc1FodDZRYzNScGU5NUV6NkRjRTJfb3lIQ19kQklYMm5NZGlNalNZbWRFbi1sb0E5V0RyOUctVVEwcUtJd3Z5QUFDdVZyRTVn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGtqeXNMMlNtSzBCMUY1ck95SGVWelpsUFFUY3VQZU1saFUwS2ttMnh3enVRb3ZNX2lMM1RkeFlWUFRIXzIzZ19rTVRNcUpwTU1RdHp5VHNlTG10TnZybTBzQzhTeTAyWkdJZ3Q4MThlMUpzU0ZTWVJvM3pieXFyZEpDaDF5ZGRmdHBObDN1TXBIemM1dFZOMl9YV0RubHFTQUw3b2lPajhOT2JVS0ltYkR6QnktbzJGT0E?oc=5",
    "date": "2026-12-22"
   },
   {
@@ -36,6 +36,13 @@
    "title": "B.C.’s missing mountain snow could become a bigger problem",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORjhILWs3N2ZnTk1BVi1tWGotSVZzYmpjSDZ2VFc0aXl0b3pkZXZvTVFkX2hiSGYwcnI1V2dTVkQ1d19pdC1QaE9TNldBc0MtN0Uwa1Y0SE1vclhTUGtRdFlqaC1ETUhIOFd3aDBycmFWVnJXVENEWXB0bHJyNV9YR1lBLVVLamF6b0QwbzNUUzFSUzJjRlJ6OFBvZjM1djF5bEpsaWZsVjNJbGNNYU5DUl9ndzU?oc=5",
    "date": "2026-12-13"
+  },
+  {
+   "cat": "media",
+   "source": "Yahoo News Canada",
+   "title": "British Columbia's snowpack is running very low for December",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZndod1VBZF9zOHRFd2UwUWxDWjlLazJaZC1XUXdsZmxUdTRuUTE0R3ZfbnhwWlp2TFNXTTdwcTFjQ2lLVFNYM1l3M3hnRmw4enk0N2JRY2ZvVFhHWFBxVmlDLVZtdHZuTVZ6ei16N0xlYmVhSktZYURURHUyR2NPcHhjRmxaZw?oc=5",
+   "date": "2026-12-12"
   },
   {
    "cat": "coalition",
@@ -64,13 +71,6 @@
    "title": "UBCM 2026: Momentum Is Building for Watershed Security in B.C.",
    "url": "https://watershedsecurity.ca/ubcm-2026/",
    "date": "2026-09-24"
-  },
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "First Nations in B.C. Interior feel 'fear and scarcity' amidst drought-stricken salmon run",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1dObG5GUVVzcFZSNExMcm9RbFhzdWF2LXZPdzVzRmJQTWFXd3BiNjhrczhkWXhPVFBPUTc4M3RqNk10M3RZLXVRZE03VlVIQ3ZkYlptQW5KSDdZbm9tM3FzSXRxY1ltT0xnU3BpX1MtRGk0WVQ5Nk05N1VIMjdTdTI1VEtTdjhyWGZNWVFnQldiQ3RtMGFOSg?oc=5",
-   "date": "2026-09-23"
   },
   {
    "cat": "media",
