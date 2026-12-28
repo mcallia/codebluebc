@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T06:35:44.465Z",
+ "updated": "2026-12-28T12:25:00.827Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
    "cat": "media",
-   "source": "Kelowna Capital News",
+   "source": "Salmon Arm Observer",
    "title": "Drought and wildfires in southern B.C. named top weather story of 2026",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdFNnOURmTXVneExDTS1SREl4aDZiakEtXzRjaG1xZFMzV1FZUnBQdlZIcDk0UGpBLTdzLWdjaWc0RWNrTkpQUUVZZEgza1ZwR2VudzNGQXhoSkZ2LWhaSzBDSXphSlgyanVhLTlmVGpsWDNzMkpia0ExZTM2ZGEtZEQ1Y2dvM0tHMHVBQUFxRlZzYnljRTJSNEdyLXc2R1FOa3Z5emd4YTNuQVhH?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUZQX2dBWURUT1FscF8zVURGNTVYMjFqRUVSRnhaQU43UURUb2YzbzVSM2JlQTMxb2dGUHNZODVjcjZhX0tqZ1l1QWdmZHZTcU1UeWxJZG1oZzZaTHl1ek1oRzhVak5EQ1lpSkVXZVBxRlhpYXBHOUowMDNrQ3Uxc0hjSmFycm1naXB3cVBiaE0zeVlQdFMwcUF6eW84cnR2SzBxUXJXSQ?oc=5",
    "date": "2026-12-25"
   },
   {
@@ -32,6 +32,13 @@
   },
   {
    "cat": "media",
+   "source": "Yahoo News Canada",
+   "title": "From B.C. wildfires to Toronto snow: Canada's wildest weather of 2026",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tT0VDdEhGWHJYeldDVmxjM2VtM1A5RlJCaWJrckNMZFpPVHVMbG5vRE8tQ0pFWDNxT1pvaEZRYlNiT1huQUtjMlJ1Y3BhNjBlSGtCZ2NjbHZEczRBR1Vpdm4zSXY2X3VKVXpUMGV2aklGek1wZUE?oc=5",
+   "date": "2026-12-15"
+  },
+  {
+   "cat": "media",
    "source": "The Weather Network",
    "title": "B.C.’s missing mountain snow could become a bigger problem",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORjhILWs3N2ZnTk1BVi1tWGotSVZzYmpjSDZ2VFc0aXl0b3pkZXZvTVFkX2hiSGYwcnI1V2dTVkQ1d19pdC1QaE9TNldBc0MtN0Uwa1Y0SE1vclhTUGtRdFlqaC1ETUhIOFd3aDBycmFWVnJXVENEWXB0bHJyNV9YR1lBLVVLamF6b0QwbzNUUzFSUzJjRlJ6OFBvZjM1djF5bEpsaWZsVjNJbGNNYU5DUl9ndzU?oc=5",
@@ -50,6 +57,13 @@
    "title": "Drought kills off some Christmas trees in Interior B.C., raising fears for future seasons",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmVlOHhFZTBKUnpRRmpLbFo1bTlmb29tS2FiWWNmbzExNmtoNm95MVNUQWtjZUFQSzJDYzVIbmk0TjVteHFleG8tMFB0bmFPZjNxbFMwQU9Yd0RUNVR0WDJ0amRmY1BXYVlpZzhtbS05M2hVM29JUEpCZ0lWU19HWVZsYVN1T0VmZlJwZmhMQnJxXzA2LUdzQW5BZkkyQU14aFE?oc=5",
    "date": "2026-12-12"
+  },
+  {
+   "cat": "media",
+   "source": "News",
+   "title": "Online info session on watershed study Dec. 14 - e-KNOW.ca",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVG9yaXhVYWNtVkxSbW15amJuX2tlWWxhUC1NelZxUVI1bTFUaUdNS2kxMDBEMEVZcW1RcVJkdUg2ZVNnRGlteVBXYThPTWkzbldaa2l3RWdrRE5pcDNDbmwxMms0Q2prTWJnYWNXYlQ4XzlaU095Z1I0aDdadkJSOVNTREphbW9iNzhza2pDckMyaXhM?oc=5",
+   "date": "2026-12-11"
   },
   {
    "cat": "coalition",
@@ -81,13 +95,6 @@
   },
   {
    "cat": "media",
-   "source": "CBC",
-   "title": "First Nations in B.C. Interior feel 'fear and scarcity' amidst drought-stricken salmon run",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1dObG5GUVVzcFZSNExMcm9RbFhzdWF2LXZPdzVzRmJQTWFXd3BiNjhrczhkWXhPVFBPUTc4M3RqNk10M3RZLXVRZE03VlVIQ3ZkYlptQW5KSDdZbm9tM3FzSXRxY1ltT0xnU3BpX1MtRGk0WVQ5Nk05N1VIMjdTdTI1VEtTdjhyWGZNWVFnQldiQ3RtMGFOSg?oc=5",
-   "date": "2026-09-23"
-  },
-  {
-   "cat": "media",
    "source": "Phys.org",
    "title": "How to tackle persistent drought: Lessons from British Columbia",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZWE5SXZUbjdlWk5uR19lcDVfRGtWbkJVdkRCZ0tzVFJvQVY0ZTcxTEVmWjJETjd1VzljV0o4Um9sZFBPUE9XRzF3OW8yclNtX24zUGt0LUFUbC00ZndkSVFmcm5ZbEkxUmRGVzhUTHpEa3k0OUpmRUh3bHp3U0g2NE9R?oc=5",
@@ -106,13 +113,6 @@
    "title": "Media Release: Sovereignty starts upstream: nine in ten British Columbians say fresh water is a matter of national security",
    "url": "https://watershedsecurity.ca/sovereignty-polling-september-2026/",
    "date": "2026-09-15"
-  },
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "B.C. drought forces volunteers to rescue salmon from drying streams",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTczZ3h3bzNGdG0yV18wQjJtMXpzWFo2d0Mwa0swcWhFcnBmNWZJcU5sZ19JbllQVXBfTkVhTnM4dk9ocHlPMDNuaS0yc21DV3BQWkNKNEJkaVVjcTB5NFFzdXdGam9MS2N4SlNFc0FwdGRPZHVKZlI2ZXBCR3BNdU9RbG5UVWM?oc=5",
-   "date": "2026-09-06"
   },
   {
    "cat": "coalition",
