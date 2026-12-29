@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:23:52.931Z",
+ "updated": "2026-12-29T18:22:35.783Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
@@ -11,16 +11,16 @@
   },
   {
    "cat": "media",
-   "source": "Kelowna Capital News",
+   "source": "Salmon Arm Observer",
    "title": "Drought and wildfires in southern B.C. named top weather story of 2026",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdFNnOURmTXVneExDTS1SREl4aDZiakEtXzRjaG1xZFMzV1FZUnBQdlZIcDk0UGpBLTdzLWdjaWc0RWNrTkpQUUVZZEgza1ZwR2VudzNGQXhoSkZ2LWhaSzBDSXphSlgyanVhLTlmVGpsWDNzMkpia0ExZTM2ZGEtZEQ1Y2dvM0tHMHVBQUFxRlZzYnljRTJSNEdyLXc2R1FOa3Z5emd4YTNuQVhH?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUZQX2dBWURUT1FscF8zVURGNTVYMjFqRUVSRnhaQU43UURUb2YzbzVSM2JlQTMxb2dGUHNZODVjcjZhX0tqZ1l1QWdmZHZTcU1UeWxJZG1oZzZaTHl1ek1oRzhVak5EQ1lpSkVXZVBxRlhpYXBHOUowMDNrQ3Uxc0hjSmFycm1naXB3cVBiaE0zeVlQdFMwcUF6eW84cnR2SzBxUXJXSQ?oc=5",
    "date": "2026-12-25"
   },
   {
    "cat": "media",
-   "source": "Nanaimo News Bulletin",
+   "source": "Comox Valley Record",
    "title": "B.C. drought, wildfires to flooding make 2026 Top 10 in Canadian weather stories",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGtqeXNMMlNtSzBCMUY1ck95SGVWelpsUFFUY3VQZU1saFUwS2ttMnh3enVRb3ZNX2lMM1RkeFlWUFRIXzIzZ19rTVRNcUpwTU1RdHp5VHNlTG10TnZybTBzQzhTeTAyWkdJZ3Q4MThlMUpzU0ZTWVJvM3pieXFyZEpDaDF5ZGRmdHBObDN1TXBIemM1dFZOMl9YV0RubHFTQUw3b2lPajhOT2JVS0ltYkR6QnktbzJGT0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTZrdVFVT0xKaldHVE5CTUdkbC1YdTVFN3FKT2N4dFV2Vi1RSWdlRDNvZ1NJNGJJQ0dvTU9uQWM3MFl4MkVHTkoyR1hBcUhmLVY4OW9DNmJQT3d0eFRsNnN1UTkzRHQ2MXNPamlqSWs4cUx5ek9kRTAxN1N0UG8yc1ZJVkUxVktxNkZzazk5QkItWDFaMWdETngxU0lEclYtQ0hTcXNneVdWdnZsbzUwLXpDUXZER1JvbDkzWg?oc=5",
    "date": "2026-12-22"
   },
   {
@@ -39,6 +39,13 @@
   },
   {
    "cat": "media",
+   "source": "Yahoo News Canada",
+   "title": "From B.C. wildfires to Toronto snow: Canada's wildest weather of 2026",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tT0VDdEhGWHJYeldDVmxjM2VtM1A5RlJCaWJrckNMZFpPVHVMbG5vRE8tQ0pFWDNxT1pvaEZRYlNiT1huQUtjMlJ1Y3BhNjBlSGtCZ2NjbHZEczRBR1Vpdm4zSXY2X3VKVXpUMGV2aklGek1wZUE?oc=5",
+   "date": "2026-12-15"
+  },
+  {
+   "cat": "media",
    "source": "The Weather Network",
    "title": "B.C.’s missing mountain snow could become a bigger problem",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORjhILWs3N2ZnTk1BVi1tWGotSVZzYmpjSDZ2VFc0aXl0b3pkZXZvTVFkX2hiSGYwcnI1V2dTVkQ1d19pdC1QaE9TNldBc0MtN0Uwa1Y0SE1vclhTUGtRdFlqaC1ETUhIOFd3aDBycmFWVnJXVENEWXB0bHJyNV9YR1lBLVVLamF6b0QwbzNUUzFSUzJjRlJ6OFBvZjM1djF5bEpsaWZsVjNJbGNNYU5DUl9ndzU?oc=5",
@@ -53,10 +60,10 @@
   },
   {
    "cat": "media",
-   "source": "News",
-   "title": "Online info session on watershed study Dec. 14 - e-KNOW.ca",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVG9yaXhVYWNtVkxSbW15amJuX2tlWWxhUC1NelZxUVI1bTFUaUdNS2kxMDBEMEVZcW1RcVJkdUg2ZVNnRGlteVBXYThPTWkzbldaa2l3RWdrRE5pcDNDbmwxMms0Q2prTWJnYWNXYlQ4XzlaU095Z1I0aDdadkJSOVNTREphbW9iNzhza2pDckMyaXhM?oc=5",
-   "date": "2026-12-11"
+   "source": "CBC",
+   "title": "Drought kills off some Christmas trees in Interior B.C., raising fears for future seasons",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmVlOHhFZTBKUnpRRmpLbFo1bTlmb29tS2FiWWNmbzExNmtoNm95MVNUQWtjZUFQSzJDYzVIbmk0TjVteHFleG8tMFB0bmFPZjNxbFMwQU9Yd0RUNVR0WDJ0amRmY1BXYVlpZzhtbS05M2hVM29JUEpCZ0lWU19HWVZsYVN1T0VmZlJwZmhMQnJxXzA2LUdzQW5BZkkyQU14aFE?oc=5",
+   "date": "2026-12-12"
   },
   {
    "cat": "media",
@@ -134,13 +141,6 @@
    "date": "2026-07-23",
    "title": "Why Building More Reservoirs Won't Solve BC's Water Problem",
    "url": "https://www.codebluebc.ca/why-building-more-reservoirs-wont-solve-bcs-water-problem"
-  },
-  {
-   "cat": "media",
-   "source": "UVic News",
-   "title": "Experts on drought in BC",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04QWhMSG55d2t3WkppWE11djIwcjRoc2U3c2o0dTR5dm5nX3F1MUFZYXplYVNiZDhiOTdraEJZN19lMFFDR1lIMmR4WDJEMVZDbUNNS3otRXFTVXh1ZmJNNXQ1Qjk1c0U1ZkU2dE1zYw?oc=5",
-   "date": "2026-07-15"
   },
   {
    "cat": "coalition",
