@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:24:25.837Z",
+ "updated": "2026-12-30T18:21:22.135Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
@@ -18,9 +18,9 @@
   },
   {
    "cat": "media",
-   "source": "Nelson Star",
+   "source": "Comox Valley Record",
    "title": "B.C. drought, wildfires to flooding make 2026 Top 10 in Canadian weather stories",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQekIwYy16cWI5N0lmSVR3am5waEhaNHJOMVRQOEJIZUMxRnpmZW1CTW9pWlNvWEloUWZIdHA4YVZRZ2lHTjZ0ZEg0eXZkQ2M3RjVRRlNRRWtnWDFHeTVNZEdRWHhRMEg5TjRhcUxSbGJYMHJkTFcwa013ZnBQZE5tb1RuQThrY1BlOXZTMUZvRUcwM0lpY1U5MXZQNWxpZGtfdlJtd25yRTRUSnA0VWNTU0NJOA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTZrdVFVT0xKaldHVE5CTUdkbC1YdTVFN3FKT2N4dFV2Vi1RSWdlRDNvZ1NJNGJJQ0dvTU9uQWM3MFl4MkVHTkoyR1hBcUhmLVY4OW9DNmJQT3d0eFRsNnN1UTkzRHQ2MXNPamlqSWs4cUx5ek9kRTAxN1N0UG8yc1ZJVkUxVktxNkZzazk5QkItWDFaMWdETngxU0lEclYtQ0hTcXNneVdWdnZsbzUwLXpDUXZER1JvbDkzWg?oc=5",
    "date": "2026-12-22"
   },
   {
@@ -43,27 +43,6 @@
    "title": "British Columbia's snowpack is running very low for December",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZndod1VBZF9zOHRFd2UwUWxDWjlLazJaZC1XUXdsZmxUdTRuUTE0R3ZfbnhwWlp2TFNXTTdwcTFjQ2lLVFNYM1l3M3hnRmw4enk0N2JRY2ZvVFhHWFBxVmlDLVZtdHZuTVZ6ei16N0xlYmVhSktZYURURHUyR2NPcHhjRmxaZw?oc=5",
    "date": "2026-12-12"
-  },
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "Drought kills off some Christmas trees in Interior B.C., raising fears for future seasons",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmVlOHhFZTBKUnpRRmpLbFo1bTlmb29tS2FiWWNmbzExNmtoNm95MVNUQWtjZUFQSzJDYzVIbmk0TjVteHFleG8tMFB0bmFPZjNxbFMwQU9Yd0RUNVR0WDJ0amRmY1BXYVlpZzhtbS05M2hVM29JUEpCZ0lWU19HWVZsYVN1T0VmZlJwZmhMQnJxXzA2LUdzQW5BZkkyQU14aFE?oc=5",
-   "date": "2026-12-12"
-  },
-  {
-   "cat": "media",
-   "source": "News",
-   "title": "Online info session on watershed study Dec. 14 - e-KNOW.ca",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVG9yaXhVYWNtVkxSbW15amJuX2tlWWxhUC1NelZxUVI1bTFUaUdNS2kxMDBEMEVZcW1RcVJkdUg2ZVNnRGlteVBXYThPTWkzbldaa2l3RWdrRE5pcDNDbmwxMms0Q2prTWJnYWNXYlQ4XzlaU095Z1I0aDdadkJSOVNTREphbW9iNzhza2pDckMyaXhM?oc=5",
-   "date": "2026-12-11"
-  },
-  {
-   "cat": "media",
-   "source": "News",
-   "title": "Northeast B.C. snowpack well below normal as province records one of its lowest early-season levels - CJDC-TV",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONVEwT0RZQWpjdkJkeXBFOUtySnV3eE5Tblc2QmYxdTdWMVdQanJVS3p1SG5tY2MxS18tbWVSQkZ0TFR4S3Z6ZGl6bnd3U1lPVWNrTWxEV1VZeU9DQm5IRjNDbHFjRlV6Uzk1MWQ2T18yVzhoblBuSnJhM2E3R182M0pMLWxUWVh6SUt0NmZXMVFMMXcyekg1TGYtbXMyem9kU09Hd19tLW9jQ2FuM2ZZS19SMTBHeFgwM3BBZGJ1LWNENDhrNWFSb184M1lxNGc?oc=5",
-   "date": "2026-12-08"
   },
   {
    "cat": "coalition",
@@ -123,6 +102,13 @@
   },
   {
    "cat": "media",
+   "source": "CBC",
+   "title": "B.C. temporarily rescinds protection order for the Salmon River watershed",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMXFkdnVDSkljOWJ0VW84M2o1cEY5dTVDRV9faktQNzhhSldqUXVuY3U5MXl2OGRSaFhaQzlFbXFyNkZJX1czMmpzQkkwR3c3Q2Iwcl9xc3lBZFR3ZkViUTFsemZISU5PcDVDRzB1SXRxVEdmOGIzdXduZzVORU1PQVlsb0otSTdzajVhbDlMTkdFWVlpWUFzNEZXeV9yYWE2N2ZaZXFXdzNDeEk?oc=5",
+   "date": "2026-08-11"
+  },
+  {
+   "cat": "media",
    "source": "Canada WaterPortal",
    "title": "Effects of Drought on Salmon in British Columbia Rivers",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4U3k1eHZ4TWxxU3NuWFh5Ym52UVZUSTM1TjNaT1I0NzJfN3NBU3FzMjNUeF9XNVM4b3BCbVVVR2U5bHBuVzA2VUhn?oc=5",
@@ -141,6 +127,20 @@
    "title": "Experts on drought in BC",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04QWhMSG55d2t3WkppWE11djIwcjRoc2U3c2o0dTR5dm5nX3F1MUFZYXplYVNiZDhiOTdraEJZN19lMFFDR1lIMmR4WDJEMVZDbUNNS3otRXFTVXh1ZmJNNXQ1Qjk1c0U1ZkU2dE1zYw?oc=5",
    "date": "2026-07-15"
+  },
+  {
+   "cat": "media",
+   "source": "BC Gov News",
+   "title": "Urging people, businesses to conserve water",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hMy1YQmlnU0hFd0tFWGVBM3h1YU16d2FxUUQ0OU5NZlRVLWVwNXVDWFpOSTROd2t2eEtWZ3Zzem43cVY4czlZTFoyWHV0UGNLSTNjc0h0eGpqUnVsVDRPRA?oc=5",
+   "date": "2026-07-14"
+  },
+  {
+   "cat": "media",
+   "source": "BC Gov News",
+   "title": "Work underway on three conservation planning projects",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBON1luUVFHOG04d2tnUVBTZDZRenFkX0szRHpFbF90aWhqN2FnN2xfUXBrdlJqVmVnMHhFRHlBeTYzbTRKRV9SNFpWTU4zQWduUVRNekJVWkVTNUp3OExxOQ?oc=5",
+   "date": "2026-07-06"
   },
   {
    "cat": "coalition",
