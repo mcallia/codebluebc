@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:56:24.145Z",
+ "updated": "2027-01-01T23:35:44.022Z",
  "note": "Refreshed automatically by .github/workflows/refresh-news.yml",
  "items": [
   {
@@ -28,13 +28,6 @@
    "source": "Nanaimo News Bulletin",
    "title": "B.C. drought, wildfires to flooding make 2026 Top 10 in Canadian weather stories",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGtqeXNMMlNtSzBCMUY1ck95SGVWelpsUFFUY3VQZU1saFUwS2ttMnh3enVRb3ZNX2lMM1RkeFlWUFRIXzIzZ19rTVRNcUpwTU1RdHp5VHNlTG10TnZybTBzQzhTeTAyWkdJZ3Q4MThlMUpzU0ZTWVJvM3pieXFyZEpDaDF5ZGRmdHBObDN1TXBIemM1dFZOMl9YV0RubHFTQUw3b2lPajhOT2JVS0ltYkR6QnktbzJGT0E?oc=5",
-   "date": "2026-12-22"
-  },
-  {
-   "cat": "media",
-   "source": "CBC",
-   "title": "Okanagan farmers prepare to scale back next year's harvest as drought conditions persist",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOV8xUHlBTi1PVHFnZmY4aWVzN3JldkNlcjFXejFPUkVYTnZQbldrZVVXbnpGei1sWGM3WlNxNERTZXR2S05IamlRUDFCQVotMGZtNnduamg3V2FYNVhBd1ByUEgtU3VlelZ1QXZiMklOcGZ2d0NxRTUwNHJKM2FXSnFZZkt1WUdDbVpMRW1LTU9Uam5KYVhxZmpqOGV6RU94VkdaT0l3S0FCUmlH?oc=5",
    "date": "2026-12-22"
   },
   {
@@ -141,6 +134,13 @@
    "date": "2026-07-23",
    "title": "Why Building More Reservoirs Won't Solve BC's Water Problem",
    "url": "https://www.codebluebc.ca/why-building-more-reservoirs-wont-solve-bcs-water-problem"
+  },
+  {
+   "cat": "media",
+   "source": "UVic News",
+   "title": "Experts on drought in BC",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04QWhMSG55d2t3WkppWE11djIwcjRoc2U3c2o0dTR5dm5nX3F1MUFZYXplYVNiZDhiOTdraEJZN19lMFFDR1lIMmR4WDJEMVZDbUNNS3otRXFTVXh1ZmJNNXQ1Qjk1c0U1ZkU2dE1zYw?oc=5",
+   "date": "2026-07-15"
   },
   {
    "cat": "coalition",
